@@ -1,5 +1,5 @@
 # Contenido
 [Inicio](Home)
-* [Casos de Uso](Casos de Uso)
+* [Necesidades iniciales](Necesidades Iniciales)
 * [Casos de Uso](Casos de Uso)
 
