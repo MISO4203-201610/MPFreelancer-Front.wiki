@@ -1,7 +1,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R001 |
 |Nombre caso de uso:| Login MPFreelancer |
-|Autor: | Diego Ruiz 
+|Autor: | Diego Ruiz |
 |Actor:| Freelancer |
 |Resumen:| El Freelancer se autentica en el sistema |
 |Precondición: | El Freelancer está registrado |
