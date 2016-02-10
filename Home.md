@@ -12,7 +12,7 @@ Welcome to the MPFreelancer-Front wiki!
 
 **Casos de Uso**
 
-![](http://i67.tinypic.com/iy1vnr.jpg)
+
 
 * [R001 Login MPFreelancer](R001 Login MPFreelancer)
 * [R002 Create an account Freelancer](R002 Create an account Freelancer)
