@@ -1,7 +1,6 @@
 ## Casos de uso **MPFreelancer**
 
 
-![](http://i67.tinypic.com/iy1vnr.jpg)
 
 
 * [R001 Login MPFreelancer](R001 Login MPFreelancer)
