@@ -15,3 +15,4 @@ Welcome to the MPFreelancer-Front wiki!
 ![](http://i67.tinypic.com/iy1vnr.jpg)
 
 **R001 Login MPFreelancer**
+* [0.8-Buscar un evento en una ciudad](0.8-Buscar un evento en una ciudad)
