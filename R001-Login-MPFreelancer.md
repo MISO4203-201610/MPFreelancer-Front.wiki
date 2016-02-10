@@ -1,4 +1,4 @@
-|  |  |
+| **Definición caso de uso** | **Autor **|
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R001 |
 |Nombre caso de uso:| Login MPFreelancer |
