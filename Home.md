@@ -14,4 +14,4 @@ Welcome to the MPFreelancer-Front wiki!
 
 ![](http://i67.tinypic.com/iy1vnr.jpg)
 
-**R001 Ingresar al sistema**
+**R001 Login MPFreelancer**
