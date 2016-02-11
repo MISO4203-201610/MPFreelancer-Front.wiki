@@ -3,7 +3,7 @@ Welcome to the MPFreelancer-Front wiki!
 **Contenido**
 
 * [Necesidades Iniciales] (Necesidades Iniciales)
-* [Casos de Uso] (#casos-de-uso)
+* [Casos de Uso] (Casos de Uso)
 
 
 **Necesidades Iniciales**
