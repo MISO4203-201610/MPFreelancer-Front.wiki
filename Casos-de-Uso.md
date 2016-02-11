@@ -8,6 +8,6 @@
 
 
 * [R001 Login](R001 Login)
-* [R002 Create an account Freelancer](R002 Create an account Freelancer)
+* [R002 Create an account](R002 Create an account)
 * [R003 View profile](R003 View profile)
 * [R004 Edit profile](R004 Edit profile)
