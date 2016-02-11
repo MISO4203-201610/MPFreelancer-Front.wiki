@@ -10,4 +10,4 @@
 |                        | 2. EL usuario selecciona la opción de _Profile_ el menú principal de la aplicación. |
 |                        | 3. El usuario puede ver la descripción de su perfil. |
 |Postcondición:| Se puede ver el perfil del usuario en la aplicación |
-|Caminos de excepción: | N/A |
+|Caminos de excepción: | El usuario selecciona otro menú en el paso 2 |
