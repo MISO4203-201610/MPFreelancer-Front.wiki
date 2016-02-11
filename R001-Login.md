@@ -12,3 +12,5 @@
 |                        | 4. El sistema valida la información. |
 |Postcondición:          | El usuario está autorizado en la aplicación. |
 |Caminos de excepción:   |En el paso 3 si las credenciales son inválidas, el sistema le informa al usuario para que intente nuevamente. |
+
+
