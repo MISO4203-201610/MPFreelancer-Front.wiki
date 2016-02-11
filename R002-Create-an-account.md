@@ -12,4 +12,4 @@
 |                        | 4. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
 || 5. Se valida y procede crear la cuenta del usuario .|
 |Postcondición:| Se puede acceder al sistema con el caso de uso R001 |
-|Caminos de excepción: |El paso 4 no se realiza correctamente|
+|Caminos de excepción: |En el paso 4 cuando la información no esta completa el sistema le informa al usuario para que intente nuevamente.|
