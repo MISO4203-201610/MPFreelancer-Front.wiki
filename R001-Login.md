@@ -13,6 +13,8 @@
 |Postcondición:          | El usuario está autorizado en la aplicación. |
 |Caminos de excepción:   |En el paso 3 si las credenciales son inválidas, el sistema le informa al usuario para que intente nuevamente. |
 
+**Con HTML**
+
 <table style="width:100%">
   <tr>
     <th>Id caso de uso:</th>  
