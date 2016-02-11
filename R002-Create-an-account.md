@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Create an account |
 |Autor: | Diego Ruiz |
 |Actor:| Freelancer, ProjectSponsor |
-|Resumen:| El actor crea una cuenta en el sistema |
+|Resumen:| El actor crea una cuenta en la aplicación |
 |Precondición: | El usuario debe llenar todos los campos del formulario de registro |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
 |                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
