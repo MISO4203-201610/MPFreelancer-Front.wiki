@@ -27,6 +27,8 @@ A continuación se indica la arquitectura planteada para el proyecto.
 
 ## Diagrama de Entidades
 
+![diagrama entidades](https://cloud.githubusercontent.com/assets/2312513/13412441/4a0df256-df11-11e5-9961-0c5564ae852d.png)
+
 # Calidad del código actual
 
 A continuación se presenta el estado actual de los proyectos de Back y de Front en Sonar.
