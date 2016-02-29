@@ -1,14 +1,14 @@
 # Conformación del equipo
 
-Se conforma equipo en clase definido por la profesora, los miembros del equipo son:
+![logo software designs](https://cloud.githubusercontent.com/assets/2312513/13412390/ed8e4b5c-df10-11e5-9ba1-07ca2bedb574.png)
+
+Se conforma equipo **Software Designs** en clase definido por la profesora, los miembros del equipo son:
 
 * Alex Chacón 
 * Camilo Niño 
 * Fernanda Calderón 
 * Fernando Gutierrez 
 * Ernesto Nobmann
-
-**Nombre del equipo**: Software Designs
 
 # Creación del grupo en Github
 
