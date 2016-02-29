@@ -20,7 +20,11 @@ Se realizó configuración de Sonar para conocer la calidad del código. Adicion
 
 ## Sonar Freelancer-Back
 
+![cuadro de mando back](https://cloud.githubusercontent.com/assets/2312513/13412756/85a5c74c-df13-11e5-8a03-6789d63cdf96.png)
+
 ## Sonar Freelancer-Front
+
+![cuadro de mando front](https://cloud.githubusercontent.com/assets/2312513/13412755/85935fc6-df13-11e5-9bef-e4382a85bc8d.png)
 
 ## Travis Back
 
