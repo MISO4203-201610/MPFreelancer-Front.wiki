@@ -28,10 +28,9 @@ Se realizó configuración de Sonar para conocer la calidad del código. Adicion
 
 ## Travis Back
 
-<img width="927" alt="travisback" src="https://cloud.githubusercontent.com/assets/2312513/13412724/3be7b78c-df13-11e5-9590-3836fdf414e0.png">
+![travis ci - test and deploy your code with confidence](https://cloud.githubusercontent.com/assets/2312513/13442623/148fce80-dff5-11e5-96d8-70688f7ace3d.png)
 
 ## Travis Front
 
-<img width="934" alt="travisfront" src="https://cloud.githubusercontent.com/assets/2312513/13412728/3e8a92e8-df13-11e5-849a-3d051b5aae21.png">
-
+![front travis ci - test and deploy your code with confidence](https://cloud.githubusercontent.com/assets/2312513/13442624/149f8a3c-dff5-11e5-8c8f-0388508d1a3a.png)
 
