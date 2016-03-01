@@ -55,7 +55,7 @@ A continuación se presenta el estado actual de los proyectos de Back y de Front
 
 ## Documentación
 
-Favor consultar [este](https://docs.google.com/document/d/1YZljUOTGS6P9Jr94xFpgqhPfaNwkjAVj8mUDyYFWjGg/edit?usp=sharing) documento el cual contiene el detalle y la documentación. 
+Favor consultar [este](https://docs.google.com/document/d/1oxg92RKSeHMvi2WADpuafFVsuJNJ1wFkqprE8g8HqGA/edit?usp=sharing) documento el cual contiene el detalle y la documentación. 
 
 # Plan Global
 
