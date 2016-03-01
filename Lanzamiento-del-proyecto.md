@@ -39,8 +39,8 @@ Se definen los siguientes roles y responsabilidades para cada miembro del grupo.
 A continuación se definen las reglas de funcionamiento del equipo:
 
 * Se definen las fechas de reunión los jueves a las 7PM y sábados a las 10AM. Dependiendo de disponibilidad de los asistentes.
-* Las reuniones en su mayoría se realizarán de forma virtual mediante Hangout , solo para casos específicos en los que todo el grupo se encuentre de acuerdo se realizarán reuniones presenciales.
-* Para generar un cronograma de las actividades que cada uno de los integrantes deberá realizar en cada semana se utilizara la KanbanFlow, una aplicación de productividad que permite crear listas de tareas, estableciendo tiempos estimados e indicando el tiempo real, además permite compartir esto con los integrantes del proyecto.
+* Las reuniones en su mayoría se realizarán de forma virtual mediante Hangouts, solo para casos específicos en los que todo el grupo se encuentre de acuerdo se realizarán reuniones presenciales.
+* Para generar un cronograma de las actividades que cada uno de los integrantes deberá realizar en cada semana se utilizará KanbanFlow, una aplicación de productividad que permite crear listas de tareas, estableciendo tiempos estimados e indicando el tiempo real, además permite compartir esto con los integrantes del proyecto.
 * En el primer ciclo se define manejar sólo la branch master, para los siguientes ciclos esta definición puede cambiar.
 * Todos los documentos se redactarán sobre Google Drive.
 * En cada reunión se definirá la entrega de resultados que se debe efectuar en la siguiente reunión, además se establece que se pueden realizar reuniones espontáneas en caso de que algún miembro necesite alguna ayuda.
