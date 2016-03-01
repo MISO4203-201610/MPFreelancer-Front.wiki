@@ -1,5 +1,5 @@
 # Gerencia de proyectos de Software - Grupo Freelancer
-
+![Logo](https://cloud.githubusercontent.com/assets/2312513/13412390/ed8e4b5c-df10-11e5-9ba1-07ca2bedb574.png)
 **Profesora**: Rubby Casallas - rcasalla@uniandes.edu.co
 
 Integrantes:
