@@ -53,6 +53,10 @@ A continuación se presenta el estado actual de los proyectos de Back y de Front
 
 ![cuadro de mando front](https://cloud.githubusercontent.com/assets/2312513/13412755/85935fc6-df13-11e5-9bef-e4382a85bc8d.png)
 
+## Documentación
+
+Favor consultar [este](https://docs.google.com/document/d/1YZljUOTGS6P9Jr94xFpgqhPfaNwkjAVj8mUDyYFWjGg/edit?usp=sharing) documento el cual contiene el detalle y la documentación. 
+
 # Plan Global
 
 A continuación se indica el alcance de cada uno de los ciclos establecidos para el desarrollo del proyecto.
