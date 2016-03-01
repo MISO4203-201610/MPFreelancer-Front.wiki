@@ -33,6 +33,10 @@ A continuación se indica la arquitectura planteada para el proyecto.
 
 ![diagrama entidades](https://cloud.githubusercontent.com/assets/2312513/13412441/4a0df256-df11-11e5-9961-0c5564ae852d.png)
 
+## Diagrama de Desarrollo
+
+![vista_desarrollo](https://cloud.githubusercontent.com/assets/2312513/13416563/ca71022e-df31-11e5-81c4-c40e87b662fb.jpg)
+
 ## Diagrama de Despliegue
 
 ![despliegue](https://cloud.githubusercontent.com/assets/2312513/13414849/bc187e90-df23-11e5-855a-57c45b1d544c.png)
