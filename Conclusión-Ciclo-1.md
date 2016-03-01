@@ -9,3 +9,4 @@ El grupo analiza lo realizado, identifica los aspectos más importante para mejo
 | 4 | Se acuerda una nueva regla de trabajo: No se llevarán a cabo acciones de push al repositorio sin que existan pruebas de funcionamiento básico y despliegue efectivo |
 | 5 | Todos los días se llevará a cabo análisis de la deuda técnica por medio de los reportes de Sonar Qube |
 | 6 |  A la fecha existen 6 días y una hora de deuda técnica. De esta deuda técnica 48 Issues con críticos y 95 Issues son mayores. Por lo tanto, el grupo decide resolver los 48 Issues críticos antes de iniciar el ciclo No. 2|
+| 7 |  Actualmente, la plataforma de integración continua Travis está reportando errores en la ejecución de las pruebas automáticas aún cuando la solución se está desplegando correctamente. La prioridad de inicio del ciclo No. 2 es corregir el código asociado a las pruebas automáticas para así garantizar una correcta interpretación de los indicadores de ejecución de Travis|
