@@ -1,6 +1,9 @@
-A continuación se presentan las conclusiones del Ciclo 1:
+CONCLUSIONES CICLO 1
 
-1. El grupo analiza lo realizado, identifica los aspectos más importante para mejorar
-2. Cada integrante reflexiona sobre su desempeño, revisa sus compromisos y le informa al grupo las acciones que hará para que su trabajo sea más efectivo. 
-3. Se encuentran deficiencias en conocimiento del uso de Git, se propone reunión de grupo en el que se explica el funcionamiento de Git y de esta forma mejorar el desarrollo del ciclo 2.
-4. Se encuentran deficiencias en el manejo de JPA y relaciones, se propone reunión de grupo para aclarar las dudas.
+Luego del trabajo realizado durante estas dos semanas, el equipo hizo un análisis acerca del desarrollo del proyecto y el trabajo grupal, identificando los siguientes aspectos a mejorar.
+
+ 1. Cada uno de los integrantes identifico que aquellos aspectos que consideraba tendrían que ser mejorados para el próximo ciclo, ..................
+
+2.Se encontraron falencias frente al correcto uso de Git, por tal motivo se acuerda una reunión cuyo fin sea la explicación del funcionamiento del Git y como no generar conflictos entre los commits y pulls.
+
+3. Se encuentran ciertas falencias en el manejo de JPA y relaciones, para ello se acuerda otra reunión con el fin de aclarar todas las dudas que existan, con ello poder ejecutar los siguientes requerimientos de forma mas  efectiva.
