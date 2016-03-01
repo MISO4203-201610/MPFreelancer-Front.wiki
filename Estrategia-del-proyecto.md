@@ -25,6 +25,10 @@ Para mitigar estos riesgos se han planteado las siguientes acciones de mitigaci√
 
 A continuaci√≥n se indica la arquitectura planteada para el proyecto.
 
+## Diagrama Funcional
+
+![contexto](https://cloud.githubusercontent.com/assets/2312513/13416207/ebffd274-df2e-11e5-8f3b-4387cb55bc8d.png)
+
 ## Diagrama de Entidades
 
 ![diagrama entidades](https://cloud.githubusercontent.com/assets/2312513/13412441/4a0df256-df11-11e5-9961-0c5564ae852d.png)
