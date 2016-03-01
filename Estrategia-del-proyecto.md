@@ -29,6 +29,18 @@ A continuación se indica la arquitectura planteada para el proyecto.
 
 ![diagrama entidades](https://cloud.githubusercontent.com/assets/2312513/13412441/4a0df256-df11-11e5-9961-0c5564ae852d.png)
 
+## Diagrama de Despliegue
+
+![despliegue](https://cloud.githubusercontent.com/assets/2312513/13414849/bc187e90-df23-11e5-855a-57c45b1d544c.png)
+
+# Diagrama de Paquetes
+
+![package diagram](https://cloud.githubusercontent.com/assets/2312513/13414855/d36be370-df23-11e5-99f2-d4fa569c1330.png)
+
+# Diagrama de Componentes
+
+![componentes](https://cloud.githubusercontent.com/assets/2312513/13414858/e1e36c8e-df23-11e5-822c-ccbb6a405e66.png)
+
 # Calidad del código actual
 
 A continuación se presenta el estado actual de los proyectos de Back y de Front en Sonar.
