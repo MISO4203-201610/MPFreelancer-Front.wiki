@@ -13,4 +13,10 @@
 
 ## Ciclo 2
 
+* [Entregable: Lanzamiento y estrategia](Lanzamiento y estrategia Ciclo 2)
+* [Entregable: Planeación y Seguimiento](Planeación y Seguimiento Ciclo 2)
+* [Entregable: Ambiente de integración continua](Ambiente de integración continua Ciclo 2)
+* [Entregable: Implementación código y pruebas backend](Implementación código y pruebas backend Ciclo 2)
+* [Entregable: Conclusión](Conclusión Ciclo 2)
+
 ## Ciclo 3
