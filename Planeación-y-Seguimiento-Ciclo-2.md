@@ -22,7 +22,7 @@ Cada lista representa un conjunto de tareas que se desarrollaran dentro de una m
 
 De ser completadas estas metas lograría cumplir a cabalidad con los objetivos del equipo para el ciclo 2.
 
-Luego de haber organizado las listas de tareas de todos las actividades, el trabajo a realizar se organizará dentro de estas listas asignando tareas específicas a cada miembro. La información detallada de las tareas asignadas a cada miembro tiene su representación en la primera hoja del siguiente documento.
+Luego de haber organizado las listas de tareas de todos las actividades, el trabajo a realizar se organizará dentro de estas listas asignando tareas específicas a cada miembro. La información detallada de las tareas asignadas a cada miembro tiene su representación en la primera hoja del [siguiente documento](https://docs.google.com/spreadsheets/d/1PErEd_EG_R4zhLrgqVNLHojB6pZCJ59sZScjb0qOGRU/edit#gid=716024848).
 
 El seguimiento a estos procesos se hará mediante el registro individual de los tiempos de cada integrante para desarrollar cada tarea y dando por cumplida cada asignación. 
 
