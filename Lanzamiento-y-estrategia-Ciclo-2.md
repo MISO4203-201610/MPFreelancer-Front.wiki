@@ -10,13 +10,23 @@
   * Cómo resolver conflictos
 2. Para el ciclo No. 2 en adelante se optará por la incorporación de un GIT FLOW en el cual existirán las siguientes ramas: (i) master, (ii) develop, (iii) features y (iv)hotfixes. Cada miembro del equipo trabajará bajo su rama feature y se llevará un merge con develop. Solo hasta que el líder de calidad apruebe se llevará un merge con la rama master.
 
-  **Análisis y resultados**: Para el ciclo No. 2 se adopta una estrategia un poco menos elaborada pero ampliamente efectiva para el manejo del repositorio GIT: se han creado ramas por cada miembro del equipo de trabajo tal como se muestra en la siguiente imagen:
-Las reglas de trabajo establecidas fueron las siguientes (i) Todo desarrollador trabaja exclusivamente sobre su rama, (ii) Todo desarrollador es el encargado de hacer merge con la rama development y (iii) los roles de integrador están a cargo de hacer merge con master.
+  **Análisis y resultados**: Para el ciclo No. 2 se adopta una estrategia un poco menos elaborada pero ampliamente efectiva para el manejo del repositorio GIT: se han creado ramas por cada miembro del equipo de trabajo tal como se muestra en la siguiente imagen.
+
+  ![image](https://cloud.githubusercontent.com/assets/2312513/13795504/3866d990-eacf-11e5-81e0-43720c28b8f9.png).
+  
+  Las reglas de trabajo establecidas fueron las siguientes (i) Todo desarrollador trabaja exclusivamente sobre su rama, (ii) Todo desarrollador es el encargado de hacer merge con la rama development y (iii) los roles de integrador están a cargo de hacer merge con master.
 3. Se encuentran ciertas falencias en el manejo de JPA y las relaciones many2many, one2many y many2one. Para salir adelante con esta tecnología se acuerda otra reunión con el fin de aclarar todas las dudas que existan y con ello poder ejecutar los siguientes requerimientos de forma más efectiva.
 
   **Análisis y resultados**: En el ciclo No. 2 se llevó a cabo una capacitación para la correcta implementación de relaciones OneToMany y ManyToOne. en particular, se llevó a cabo una explicación detallada con el siguiente ejemplo: 
+
+  ![image](https://cloud.githubusercontent.com/assets/2312513/13795614/ea4fc144-eacf-11e5-92f9-f0995e2e0914.png)
+
 4. Se acuerda una nueva regla de trabajo: No se llevarán a cabo acciones de push al repositorio sin que existan pruebas de funcionamiento básico y despliegue efectivo.
-Análisis y resultados: Es necesario seguir trabajando en este tema. La plataforma Travis muestra los siguientes reportes.
+
+  **Análisis y resultados**: Es necesario seguir trabajando en este tema. La plataforma Travis muestra los siguientes reportes.
+
+  ![image](https://cloud.githubusercontent.com/assets/2312513/13795651/1709eb24-ead0-11e5-873c-d4c394838536.png)
+
 5. Todos los días se llevará a cabo análisis de la deuda técnica por medio de los reportes de Sonar Qube
 
   **Análisis y resultados**: El Sonar Qube se convirtió en una herramienta de análisis en el cual el equipo evaluaba de manera diaria la deuda técnica y la calidad del código implementado por medio del índice de cobertura de pruebas.
