@@ -58,3 +58,23 @@ Para el ciclo dos de desarrollo se han identificado 7 riesgos. Cada riesgo y sus
   * Leer documento de requerimientos
   * Reuniones de aclaración de alcance de requerimientos
   * Reuniones de seguimiento
+
+## Identificación de requerimientos
+
+Se definieron los siguientes requerimientos para el Ciclo 2.
+
+| Requerimiento | Responsable |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
+| Como sponsor quiero tener una opción en mi usuario para poder asociar sprints a mis proyectos. | Alex Chacón |
+| Como freelancer quiero ver todos los proyectos a los cuales he aplicado. | Camilo Niño |
+| Enriquecer la entidad WorkExperience con los campos “Precio”, “Rate” y “URL”.  Además como FreeLancer quiero ver, crear, modificar y eliminar todos mis curriculums. | Maria Fernanda Calderón |
+| Como FreeLancer quiero ver, crear, modificar y eliminar todos mis curriculums. | Pedro Fernando Gutierrez |
+| Como freelancer quiero ver, crear, modificar y eliminar todas mis entradas de blogs. | Ernesto Nobmann |
+
+## Criterios de selección de requerimientos para el ciclo No. 2
+
+La elección de los requerimientos fue realizada de acuerdo a los siguientes criterios:
+
+* Impacto y valor para el cliente: de acuerdo al enunciado se han seleccionado los requerimientos funcionales que más valor le dan al cliente. Estos requerimientos fueron valorados y estimados por cada miembro del equipo de trabajo.
+
+* Los requerimientos seleccionados están ampliamente relacionados con la línea de trabajo definida para el ciclo No. 1. Es decir, cada miembro del equipo trabajo sobre la continuación de requerimientos del ciclo No. 1
