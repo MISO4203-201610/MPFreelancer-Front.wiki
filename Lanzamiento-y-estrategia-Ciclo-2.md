@@ -33,10 +33,18 @@
 6. A la fecha existen 6 días y una hora de deuda técnica. De esta deuda técnica 48 Issues con críticos y 95 Issues son mayores. Por lo tanto, el grupo decide resolver los 48 Issues críticos antes de iniciar el ciclo No. 2.
 
   **Análisis y resultados**: A la fecha existe una deuda técnica de 3 días y 3 horas tal como se muestra en la siguiente gráfica.
+
+  ![image](https://cloud.githubusercontent.com/assets/2312513/13795688/55ef64a4-ead0-11e5-824c-aa5dcd485a6d.png)
+
   Por otro lado, la cobertura de pruebas asciende al 59.6%
+
+  ![image](https://cloud.githubusercontent.com/assets/2312513/13795705/639cac24-ead0-11e5-9ddd-7f5611cee8a1.png)
+
 7. Actualmente, la plataforma de integración continua Travis está reportando errores en la ejecución de las pruebas automáticas aún cuando la solución se está desplegando correctamente. La prioridad de inicio del ciclo No. 2 es corregir el código asociado a las pruebas automáticas para así garantizar una correcta interpretación de los indicadores de ejecución de Travis.
 
   **Análisis y resultados**: Al final del ciclo No. 2 la plataforma de integración contínua Travis reporta una ejecución exitosa de pruebas sobre las ramas develop y master del proyecto.
+
+  ![image](https://cloud.githubusercontent.com/assets/2312513/13795773/c37dc7b8-ead0-11e5-9cc6-48fd7e575303.png)
 
 ## Revisar los riesgos del proyecto
 
