@@ -85,7 +85,7 @@ Se definieron los siguientes requerimientos para el Ciclo 2.
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
 | Como sponsor quiero tener una opción en mi usuario para poder asociar sprints a mis proyectos. | Alex Chacón |
 | Como freelancer quiero ver todos los proyectos a los cuales he aplicado. | Camilo Niño |
-| Enriquecer la entidad WorkExperience con los campos “Precio”, “Rate” y “URL”.  Además como FreeLancer quiero ver, crear, modificar y eliminar todos mis curriculums. | Maria Fernanda Calderón |
+| Enriquecer la entidad WorkExperience con los campos “Precio”, “Rate” y “URL”. |
 | Como FreeLancer quiero ver, crear, modificar y eliminar todos mis curriculums. | Pedro Fernando Gutierrez |
 | Como freelancer quiero ver, crear, modificar y eliminar todas mis entradas de blogs. | Ernesto Nobmann |
 
