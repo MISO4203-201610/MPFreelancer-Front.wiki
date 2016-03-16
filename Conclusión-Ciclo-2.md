@@ -46,7 +46,7 @@ Se presentan las siguientes gráficas:
 * [Diagrama de Gantt](https://cloud.githubusercontent.com/assets/2312513/13801286/6c6cfc86-eafe-11e5-8da6-79d7fc5ec01c.png)
 * [Carga de trabajo](https://cloud.githubusercontent.com/assets/2312513/13801250/2b0583f8-eafe-11e5-82d6-ae58b0f82f08.png)
 
-## Reflexión estrella de mar Individual y Grupal
+## Reflexión estrella de mar y planes de mejora
 
 1. **Empezar a hacer**
   * Revisar que las prueban sean exitosas localmente para luego si subirlo
@@ -76,4 +76,3 @@ Se presentan las siguientes gráficas:
   * Reuniones sin temas puntuales a tratar
   * Hacer las reuniones de más de una hora y 30 minutos. Más tiempo implica poca productividad. Para llevara a cabo reuniones efectivas es necesario llevara todos los elementos de la reunión preparados como lo son: (i) propuesta de tiempos en el teamwork, (ii) propuesta de actividades, (iii) manuales de usuarios y capacitaciones, etc.
   * Realizar trabajo aislado e individual. Fomentar discusiones prolongadas.
-
