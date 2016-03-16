@@ -31,6 +31,11 @@ A continuación se presentan las acciones de mejora de cada integrante del grupo
 | Pedro Fernando Gutiérrez | Incluir a los demás compañeros en las dudas con el fin de buscar una solución que sea conocida por todos. |
 | Pedro Fernando Gutiérrez | Mejorar mi participación en el grupo con el  rol como Líder de Integración. |
 | Ernesto Nobmann | Realizar mayor investigación de temas relevantes a J2EE y nuevas tecnologías como Angular |
+| Alex Chacón | Realizar una mejor gestión del tiempo personal con respecto a todas las actividades llevadas a cabo en el marco del proyecto  |
+| Alex Chacón | Ayudar a planear de mejor manera las actividades asociadas al ciclo del proyecto. Tener en cuenta actividades de capacitación, presentaciones, capacitaciones y gestión de riesgos  |
+| Alex Chacón | Escuchar con más atención las observaciones de los demás con el objetivo de enriqueser el trabajo en equipo |
+| Alex Chacón | Ayudar a distribuir de manera más efectiva las actividades y responsabilidades de cada miembro del equipo |
+| Alex Chacón | Ser más receptivo a críticas y comentarios sobre el trabajo personal y sobre la gestión del equipo de trabajo. |
 
 ## Métricas de producto
 
