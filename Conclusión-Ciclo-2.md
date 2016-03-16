@@ -34,7 +34,10 @@ A continuación se presentan las acciones de mejora de cada integrante del grupo
 
 ## Métricas de producto
 
-Favor consultar el [documento compartido en drive](https://docs.google.com/document/d/1-dnzz1RhPg_P3ttLu4yzi4xK-nFo4i_3C_mP97QgkSg/edit#heading=h.3dy6vkm).
+Debido al detalle del análisis se decide crear documento compartido en el cual se encuentra:
+
+* [Registro y análisis de métricas](https://docs.google.com/document/d/1-dnzz1RhPg_P3ttLu4yzi4xK-nFo4i_3C_mP97QgkSg/edit)
+* [Comparación de ciclos teniendo en cuenta los proyectos](https://docs.google.com/spreadsheets/d/1OsyOuim7hkGrJlSjQL706yGKWNg2ozbrq6T-iRyd4Hs/edit#gid=746889774)
 
 ## Métricas de proceso
 
@@ -42,3 +45,35 @@ Se presentan las siguientes gráficas:
 
 * [Diagrama de Gantt](https://cloud.githubusercontent.com/assets/2312513/13801286/6c6cfc86-eafe-11e5-8da6-79d7fc5ec01c.png)
 * [Carga de trabajo](https://cloud.githubusercontent.com/assets/2312513/13801250/2b0583f8-eafe-11e5-82d6-ae58b0f82f08.png)
+
+## Reflexión estrella de mar Individual y Grupal
+
+1. **Empezar a hacer**
+  * Revisar que las prueban sean exitosas localmente para luego si subirlo
+  * Un scrum, es decir una reunión diaria de 5 minutos en la cual se socialicen los temas en los que cada miembro del equipo está trabajo y los problemas que se han tenido.
+  * Fijar objetivos claros para cada una de las reuniones de definición o seguimiento.
+  * Lograr hacer reuniones efectivas donde los objetivos sean claramente definidos
+  * Realizar pruebas estandarizadas y completas. Documentar exhaustivamente el código. Priorizar y ordenar desarrollos.
+2. **Hacer más de**
+  * Mejorar las pruebas
+  * Planeación detallada de actividades en la plataforma TeamWork. Varias actividades no se han planeado y se tienen que registrar en la lista de Misceláneos.
+  * Las capacitaciones internas del grupo en donde los integrantes conocedores y con experiencia en la tecnología comparten sus conocimientos a quienes no conocemos
+  * Capacitación interna del grupo impartida por los integrantes que conocen y tienen experiencia en la tecnología hacia quienes no conocemos o estamos aprendiendo.
+  * Establecer mejor comunicación. Continuar con espíritu investigativo. Interactuar más frecuente con el tablero de actividades. Disponer de un acompañamiento en el equipo de desarrollo
+3. **Continuar haciendo**
+  * Trabajo de pares
+  * Reuniones de seguimiento los sábado y los domingo. En estas reuniones se da una retrospectiva de las tareas programadas, se identifican las tareas en progreso y se identifican las tareas faltantes para lograr el objetivo.
+  * Espíritu investigativo, aceptando los retos con positivismo para cumplir con los compromisos que impone cada ciclo.
+  * Espíritu de investigación y calidad en las tareas desarrolladas
+  * Realizar seguimientos continuos. Continuar con los roles establecidos al inicio del proyecto. Mantener el acompañamiento continuo en las nuevas tecnologías.
+4. **Dejar de hacer**
+  * Reuniones de larga duración
+  * Subir código que no se encuentra probado ya que las estadísticas del equipo se ven afectadas.
+  * Reuniones sin objetivos claros y seguimientos sin la debida identificación de actividades.
+  * Reuniones extensas sin objetivos claros.
+  * Incumplir las citas del equipo. Implementar desarrollos que no serán evaluados. Interpretar una idea a la ligera. Apresurar desarrollos frente a protocolos.
+5. **Hacer menos de**
+  * Reuniones sin temas puntuales a tratar
+  * Hacer las reuniones de más de una hora y 30 minutos. Más tiempo implica poca productividad. Para llevara a cabo reuniones efectivas es necesario llevara todos los elementos de la reunión preparados como lo son: (i) propuesta de tiempos en el teamwork, (ii) propuesta de actividades, (iii) manuales de usuarios y capacitaciones, etc.
+  * Realizar trabajo aislado e individual. Fomentar discusiones prolongadas.
+
