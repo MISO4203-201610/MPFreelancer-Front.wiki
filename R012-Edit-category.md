@@ -14,4 +14,4 @@
 |                        | 6. El usuario selecciona la opción _Save_ para guardar la categoría. |
 |                        | 7. La aplicación guarda los cambios de la categoría. |
 |Postcondición:| Se puede ver la categoría con las ediciones realizadas en el menú _Category_|
-|Caminos de excepción: | El usuario no completa los campos del formulario correctamente en el paso 5, el usuario no tiene una categoría creada en el paso 3 |
+|Caminos de excepción: |  |
