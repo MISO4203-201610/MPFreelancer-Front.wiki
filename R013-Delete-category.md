@@ -11,4 +11,4 @@
 |                        | 3. El usuario selecciona la opción _Delete_ para la categoría a borrar en la aplicación. |
 |                        | 4. La aplicación borra la categoría. |
 |Postcondición:| La categoría ha sido borrada y en el menú _Category_ del usuario ya no aparecerá la categoría|
-|Caminos de excepción: | El usuario no tiene categorías a borrar en el paso 3|
+|Caminos de excepción: | |
