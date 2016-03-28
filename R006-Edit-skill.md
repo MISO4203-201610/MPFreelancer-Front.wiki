@@ -10,4 +10,4 @@
 |                        | 2. EL usuario selecciona la opción de _Skill_ del menú principal de la aplicación. |
 |                        | 3. El usuario puede editar los campos de su habilidad en la aplicación. |
 |Postcondición:| Se puede ver en el perfil del usuario en la aplicación actualizada la habilidad cuando ha realizado la edición|
-|Caminos de excepción: | El usuario no completa los campos de edición en el paso 3|
+|Caminos de excepción: | |
