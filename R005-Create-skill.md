@@ -11,4 +11,4 @@
 |                        | 3. El usuario puede crear una habilidad llenando los campos del formulario de Skill en la aplicación. |
 |                        | 4. El usuario guarda la habilidad seleccionando el boton _Save_ en el formulario. |
 |Postcondición:| Se puede ver en el perfil del usuario las nueva habilidad creada|
-|Caminos de excepción: | El usuario no completa los campos del formulario en el paso 3 |
+|Caminos de excepción: | |
