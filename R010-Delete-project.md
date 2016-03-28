@@ -11,4 +11,4 @@
 |                        | 3. El usuario selecciona la opción _Delete_ para el proyecto a borrar en la aplicación. |
 |                        | 4. La aplicación borra el proyecto. |
 |Postcondición:| El proyecto ha sido borrado y en el menú _Profile_ del usuario ya no aparecerá el proyecto|
-|Caminos de excepción: | El usuario no tiene proyectos a borrar en el paso 3|
+|Caminos de excepción: | |
