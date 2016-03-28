@@ -14,4 +14,4 @@
 |                        | 6. El usuario selecciona la opción _Save_ para guardar el proyecto. |
 |                        | 7. La aplicación guarda los cambios del proyecto. |
 |Postcondición:| Se puede ver el proyecto con las ediciones realizadas en el menú _Project_ y en el menú _Profile_ del usuario|
-|Caminos de excepción: | El usuario no completa los campos del formulario correctamente en el paso 5, el usuario no tiene un proyecto creado en el paso 3 |
+|Caminos de excepción: | |
