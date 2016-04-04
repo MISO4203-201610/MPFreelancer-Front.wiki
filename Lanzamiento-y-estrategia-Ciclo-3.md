@@ -43,11 +43,11 @@ Teniendo en cuenta los resultados de ciclos anteriores, se establece el siguient
 
 * Se establecen las siguientes directrices respecto a los resultados de SonarQube:
 
-   * Deuda técnica: Para asegurar que la deuda técnica no sea mayor, se deberá formalizar el proceso tomando una foto antes y después de subir la información a Github, esto deberá quedado anexado en la tarea de Teamwork.
+   * **Deuda técnica**: Para asegurar que la deuda técnica no sea mayor, se deberá formalizar el proceso tomando una foto antes y después de subir la información a Github, esto deberá quedado anexado en la tarea de Teamwork.
 Cobertura de pruebas: Similar a lo anterior, se deberá tomar medida de la cobertura anterior y la nueva cobertura, esto para poder certificar que con cada commit, la cobertura sea mayor.
-   * Revisión y corrección de issues: Similar al ciclo anterior, cada miembro tomará 5 issues los cuales deberá resolver en el transcurso del ciclo.
+   * **Revisión y corrección de issues**: Similar al ciclo anterior, cada miembro tomará 5 issues los cuales deberá resolver en el transcurso del ciclo.
 
 * Respecto a temas de versionamiento se define:
 
-Debido a inconvenientes en el ciclo anterior, el último día en el que se pueden subir cambios será el día domingo, esto para que el lunes se pueda realizar el proceso de merge a la rama master y creación de documentos de análisis.
+  * Debido a inconvenientes en el ciclo anterior, el último día en el que se pueden subir cambios será el día domingo, esto para que el lunes se pueda realizar el proceso de merge a la rama master y creación de documentos de análisis.
 
