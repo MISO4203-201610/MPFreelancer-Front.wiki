@@ -1,6 +1,6 @@
 # Lanzamiento
 
-Revisar y entender los objetivos generales del ciclo para el equipo y los individuales.
+Cada integrante del equipo realizó un análisis individual de los objetivos generales y luego en la reunión de grupo se discutieron, revisaron y entendieron cada uno de estos objetivos teniendo en cuenta los siguientes puntos:
 
 * Objetivos Generales para el Equipo:
 
@@ -11,6 +11,8 @@ Revisar y entender los objetivos generales del ciclo para el equipo y los indivi
   * Estimar el tiempo de construcción de los artefactos del ciclo 3 del producto utilizando Probe
   * Realizar una planeación semanal y hacer seguimiento utilizando la técnica de valor ganado
 
+Cada miembro del equipo realizó una revisión y entendimiento de los objetivos de los integrantes teniendo en cuenta los siguientes puntos:
+
 * Objetivos Integrantes
 
   * Incluir en su plan de acción acciones de mejora que respondan constructivamente con la evaluación de pares.
@@ -20,7 +22,9 @@ Revisar y entender los objetivos generales del ciclo para el equipo y los indivi
   * Mantener actualizada la matriz de requerimientos
   * Registrar los tiempos invertidos en las tareas.
 
-Precisar los objetivos con respecto al proceso de mejora del equipo (al menos 3 objetivos), de acuerdo con lo analizado en el ciclo 2 y el estado actual de los riesgos. Asociar al menos una métrica que permita evidenciar que el objetivo se cumplió.
+## Objetivos de mejora
+
+Se establecieron los siguientes objetivos de mejora con sus respectivas métricas.
 
 | **Objetivos de mejora del Equipo** | **Métrica** |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
