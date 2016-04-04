@@ -62,3 +62,7 @@ De acuerdo a los riesgos identificados en el ciclo No. 2, el desarrollo global d
 | 3 | Implementación y ejecución de pruebas en el BackEnd | 90% | Alto | <ul><li>Se deberán corregir las pruebas de backend que fallaron en el ciclo No. 2</li><li>Se deberá dar nuevamente una capacitación en pruebas de BackEnd.</li><li>Un miembro del equipo deberá estar monitoreando la plataforma travis con el objetivo de alertar al equipo de desarrollo en el momento en que alguna de las pruebas falle.</li><li>Este miembro del equipo también será responsable de ayudar a corregir el error reportado. </li></ul>|
 | 4 | Manejo del repositorio de fuentes  Git | 50% | Alto | <ul><li>Cada miembro del equipo deberá utilizar SourceTree y se deberá implementar GitFlow para el desarrollo de las nuevas funcionalidades.</li><li>No se recomienda utilizar las herramientas de manejo de control de versiones embebidas en el IDE de desarrollo.</li></ul> |
 | 5 | Aumento de la deuda técnica relacionada con la cobertura de código asociada a las pruebas de FrontEnd y BackEnd | 90% | Alto | <ul><li>Cada miembro del equipo estará encargado de implementar las pruebas de FrontEnd y BackEnd y deberá garantizar que la cobertura de código de estas pruebas se ve reflejada en la plataforma Sonar.</li><li>Un miembro del equipo controlará la cobertura de código de Sonar y alertará a los demás miembros en las reuniones de seguimiento</li></ul> |
+
+## Presentación
+
+Se creó presentación en Prezi la cual puede ser vista en el siguiente link.
