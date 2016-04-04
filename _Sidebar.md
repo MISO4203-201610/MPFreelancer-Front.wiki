@@ -20,3 +20,5 @@
 * [Entregable: Conclusión](Conclusión Ciclo 2)
 
 ## Ciclo 3
+
+* [Entregable: Lanzamiento y estrategia](Lanzamiento y estrategia Ciclo 3)
