@@ -76,4 +76,4 @@ De acuerdo a los riesgos identificados en el ciclo No. 2, el desarrollo global d
 
 ## Presentación
 
-Se creó presentación en Prezi la cual puede ser vista en el siguiente link.
+Se creó presentación en Prezi la cual puede ser vista en el siguiente (link)[https://prezi.com/oxcjtxh4bt6g/software-designr/?utm_campaign=share&utm_medium=copy].
