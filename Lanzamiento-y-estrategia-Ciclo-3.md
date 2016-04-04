@@ -35,7 +35,18 @@ Se establecieron los siguientes objetivos de mejora con sus respectivas métrica
 
 # Estrategia
 
-Realizamos una estimación inicial de la implementación de los requerimientos utilizando el método de juicio de expertos (Delphi), siguiendo las instrucciones Método Delphi, los resultados se encuentran en el [documento compartido](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit?usp=sharing)
+## Requerimientos seleccionados
+
+Realizamos una estimación inicial de la implementación de los requerimientos utilizando el método de juicio de expertos (Delphi), siguiendo las instrucciones Método Delphi, los resultados se encuentran en el [documento compartido](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit?usp=sharing). La priorización de cada uno de los requerimientos se realizó  teniendo en cuenta los siguientes aspectos:
+
+* **Distribución del trabajo**: Se tuvo en cuenta que la estimación de tiempos para los requerimientos del ciclo 3 y 4 fuera aproximadamente la misma.
+
+* **Valor para el cliente**: Se planteó hacer dos entregables importantes al clientes. Para el ciclo 3 , entregar la una nueva funcionalidad para la solicitud de nuevos proyectos . Finalmente para el ciclo 4, el envío de correos y la generación de blogs por parte de los usuarios.
+
+* **Estimación**: A partir de la estimación de cálculo un promedio de horas diarias de trabajo con los requerimientos de cada ciclo, teniendo como objetivo para el equipo un trabajo diario de 3 horas aproximadamente.
+
+* **Mitigación de Riesgos**: Teniendo en cuenta los riegos se asignaron menos requerimientos al ciclo tres con el fin de poder dedicar tiempo a la curva de aprendizaje en la generación de pruebas a nivel de frontEnd y a la reducción de la deuda técnica.
+
 
 ## Plan de calidad
 
