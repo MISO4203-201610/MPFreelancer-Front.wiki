@@ -37,3 +37,17 @@ Precisar los objetivos con respecto al proceso de mejora del equipo (al menos 3 
 
 Realizamos una estimación inicial de la implementación de los requerimientos utilizando el método de juicio de expertos (Delphi), siguiendo las instrucciones Método Delphi, los resultados se encuentran en el [documento compartido](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit?usp=sharing)
 
+### Plan de calidad
+
+Teniendo en cuenta los resultados de ciclos anteriores, se establece el siguiente plan de calidad de software.
+
+* Se establecen las siguientes directrices respecto a los resultados de SonarQube:
+
+   ** Deuda técnica: Para asegurar que la deuda técnica no sea mayor, se deberá formalizar el proceso tomando una foto antes y después de subir la información a Github, esto deberá quedado anexado en la tarea de Teamwork.
+Cobertura de pruebas: Similar a lo anterior, se deberá tomar medida de la cobertura anterior y la nueva cobertura, esto para poder certificar que con cada commit, la cobertura sea mayor.
+   ** Revisión y corrección de issues: Similar al ciclo anterior, cada miembro tomará 5 issues los cuales deberá resolver en el transcurso del ciclo.
+
+* Respecto a temas de versionamiento se define:
+
+Debido a inconvenientes en el ciclo anterior, el último día en el que se pueden subir cambios será el día domingo, esto para que el lunes se pueda realizar el proceso de merge a la rama master y creación de documentos de análisis.
+
