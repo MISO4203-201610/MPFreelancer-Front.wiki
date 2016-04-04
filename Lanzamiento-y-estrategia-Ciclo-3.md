@@ -27,15 +27,11 @@ Cada miembro del equipo realizó una revisión y entendimiento de los objetivos 
 Se establecieron los siguientes objetivos de mejora con sus respectivas métricas.
 
 | **Objetivos de mejora del Equipo** | **Métrica** |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| Mejorar el seguimiento de tareas, actividades, compromisos y responsables. | Número de reuniones diarias durante el ciclo. |
-| (Estrella de mar Ciclo 2) | Reuniones de seguimiento diarias durante todo el ciclo, con la participación de todos los integrantes. |
-| Mejorar la Planeación. Realizar una planeación detallada en el Team. | Disminuir Misceláneos |
-| (Estrella de mar Ciclo 2) |  |
-| Potenciar en el grupo los conocimientos sobre las tecnologías, arquitectura y herramientas utilizadas; apoyados en la experiencia de cada integrante con el fin de realizar  capacitaciones internas. | Encuestas con retroalimentación de las capacitaciones. |
-|  | Porcentaje de cumplimiento en la implementación de los requerimientos de cada integrante. |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
+| Mejorar el seguimiento de tareas, actividades, compromisos y responsables. (Estrella de mar Ciclo 2) | <ul><li>Número de reuniones diarias durante el ciclo.</li><li>Reuniones de seguimiento diarias durante todo el ciclo, con la participación de todos los integrantes.</li></ul> |
+| Mejorar la Planeación. Realizar una planeación detallada en el Team. (Estrella de mar Ciclo 2) | Disminuir Misceláneos |
+| Potenciar en el grupo los conocimientos sobre las tecnologías, arquitectura y herramientas utilizadas; apoyados en la experiencia de cada integrante con el fin de realizar  capacitaciones internas. | <ul><li>Encuestas con retroalimentación de las capacitaciones.</li><li>Porcentaje de cumplimiento en la implementación de los requerimientos de cada integrante.</li></ul>|
 | Mejorar la calidad de lo que se produce mediante el control de la deuda técnica e indicador de cubrimiento. | Disminuir deuda técnica |
-|  | Indicador de Cubrimiento |
 
 # Estrategia
 
