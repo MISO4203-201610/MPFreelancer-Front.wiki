@@ -1,0 +1,34 @@
+## Lanzamiento
+
+Revisar y entender los objetivos generales del ciclo para el equipo y los individuales.
+
+* Objetivos Generales para el Equipo:
+
+  * Definir los objetivos del ciclo 3 de acuerdo con el plan de mejora del ciclo 2
+  * Analizar y seleccionar un conjunto de requerimientos para el ciclo 3 a partir de los propuestos por el cliente.
+  * Producir un incremento funcional en la aplicación que incluya pruebas automatizadas de todas las capas y que se evidencie en los  indicadores de cubrimiento. 
+  * Mantener actualizada la matriz de requerimientos funcionales del ciclo
+  * Estimar el tiempo de construcción de los artefactos del ciclo 3 del producto utilizando Probe
+  * Realizar una planeación semanal y hacer seguimiento utilizando la técnica de valor ganado
+
+* Objetivos Integrantes
+
+  * Incluir en su plan de acción acciones de mejora que respondan constructivamente con la evaluación de pares.
+  * Participar, colaborar, proponer, atender las reuniones, seguir cumpliendo las reglas de funcionamiento y propender porque el plan de mejora del ciclo 2 se incluya en las acciones del ciclo 3
+  * Entender los objetivos del ciclo 3
+  * Participar en la adaptación de los nuevos integrantes del grupo o con su nuevo grupo.
+  * Mantener actualizada la matriz de requerimientos
+  * Registrar los tiempos invertidos en las tareas.
+
+Precisar los objetivos con respecto al proceso de mejora del equipo (al menos 3 objetivos), de acuerdo con lo analizado en el ciclo 2 y el estado actual de los riesgos. Asociar al menos una métrica que permita evidenciar que el objetivo se cumplió.
+
+| **Objetivos de mejora del Equipo** | **Métrica** |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| Mejorar el seguimiento de tareas, actividades, compromisos y responsables. | Número de reuniones diarias durante el ciclo. |
+| (Estrella de mar Ciclo 2) | Reuniones de seguimiento diarias durante todo el ciclo, con la participación de todos los integrantes. |
+| Mejorar la Planeación. Realizar una planeación detallada en el Team. | Disminuir Misceláneos |
+| (Estrella de mar Ciclo 2) |  |
+| Potenciar en el grupo los conocimientos sobre las tecnologías, arquitectura y herramientas utilizadas; apoyados en la experiencia de cada integrante con el fin de realizar  capacitaciones internas. | Encuestas con retroalimentación de las capacitaciones. |
+|  | Porcentaje de cumplimiento en la implementación de los requerimientos de cada integrante. |
+| Mejorar la calidad de lo que se produce mediante el control de la deuda técnica e indicador de cubrimiento. | Disminuir deuda técnica |
+|  | Indicador de Cubrimiento |
