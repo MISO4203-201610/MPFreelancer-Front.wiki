@@ -37,7 +37,7 @@ Precisar los objetivos con respecto al proceso de mejora del equipo (al menos 3 
 
 Realizamos una estimación inicial de la implementación de los requerimientos utilizando el método de juicio de expertos (Delphi), siguiendo las instrucciones Método Delphi, los resultados se encuentran en el [documento compartido](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit?usp=sharing)
 
-### Plan de calidad
+## Plan de calidad
 
 Teniendo en cuenta los resultados de ciclos anteriores, se establece el siguiente plan de calidad de software.
 
@@ -51,3 +51,14 @@ Cobertura de pruebas: Similar a lo anterior, se deberá tomar medida de la cober
 
   * Debido a inconvenientes en el ciclo anterior, el último día en el que se pueden subir cambios será el día domingo, esto para que el lunes se pueda realizar el proceso de merge a la rama master y creación de documentos de análisis.
 
+## Replanteamiento de los riesgos
+
+De acuerdo a los riesgos identificados en el ciclo No. 2, el desarrollo global del producto y las características del equipo de trabajo se replantea el plan de riesgo del ciclo No. 3 de la siguiente manera:
+
+| ID | FUENTE | PROBABILIDAD | IMPACTO | PLAN DE MITIGACIÓN |
+|----|-----------------------------------------------------------------------------------------------------------------|--------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | El equipo no está cumpliendo con las reuniones de seguimiento | 90% | Alto | <ul><li>Actualmente, las reuniones de trabajo se programaron para los días jueves y los sábados. Sin embargo, las reuniones de los sábados no se están llevando a cabo lo cual representa un riesgo de alto impacto en las etapas finales del proyecto.</li> <li>Se propone una reunión de seguimiento adicional el día domingo a las 7:00 p.m. con el objetivo de analizar el avance del proyecto y resolver dudas de implementación y preguntas relacionadas con la metodología de desarrollo</li></ul>|
+| 2 | Implementación y ejecución de pruebas en el FrontEnd | 90% | Alto | <ul><li>Todos los miembros del equipo de trabajo deberán tomar la capacitación de pruebas de front end dada por la monitoría del curso.</li><li>Un miembro del equipo de trabajo estará encargado de solucionar dudas relacionadas con la pruebas de la capa de front end</li></ul> |
+| 3 | Implementación y ejecución de pruebas en el BackEnd | 90% | Alto | <ul><li>Se deberán corregir las pruebas de backend que fallaron en el ciclo No. 2</li><li>Se deberá dar nuevamente una capacitación en pruebas de BackEnd.</li><li>Un miembro del equipo deberá estar monitoreando la plataforma travis con el objetivo de alertar al equipo de desarrollo en el momento en que alguna de las pruebas falle.</li><li>Este miembro del equipo también será responsable de ayudar a corregir el error reportado. </li></ul>|
+| 4 | Manejo del repositorio de fuentes  Git | 50% | Alto | <ul><li>Cada miembro del equipo deberá utilizar SourceTree y se deberá implementar GitFlow para el desarrollo de las nuevas funcionalidades.</li><li>No se recomienda utilizar las herramientas de manejo de control de versiones embebidas en el IDE de desarrollo.</li></ul> |
+| 5 | Aumento de la deuda técnica relacionada con la cobertura de código asociada a las pruebas de FrontEnd y BackEnd | 90% | Alto | <ul><li>Cada miembro del equipo estará encargado de implementar las pruebas de FrontEnd y BackEnd y deberá garantizar que la cobertura de código de estas pruebas se ve reflejada en la plataforma Sonar.</li><li>Un miembro del equipo controlará la cobertura de código de Sonar y alertará a los demás miembros en las reuniones de seguimiento</li></ul> |
