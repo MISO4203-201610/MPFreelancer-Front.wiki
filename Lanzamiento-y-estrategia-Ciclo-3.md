@@ -1,4 +1,4 @@
-## Lanzamiento
+# Lanzamiento
 
 Revisar y entender los objetivos generales del ciclo para el equipo y los individuales.
 
@@ -32,3 +32,8 @@ Precisar los objetivos con respecto al proceso de mejora del equipo (al menos 3 
 |  | Porcentaje de cumplimiento en la implementación de los requerimientos de cada integrante. |
 | Mejorar la calidad de lo que se produce mediante el control de la deuda técnica e indicador de cubrimiento. | Disminuir deuda técnica |
 |  | Indicador de Cubrimiento |
+
+# Estrategia
+
+Realizamos una estimación inicial de la implementación de los requerimientos utilizando el método de juicio de expertos (Delphi), siguiendo las instrucciones Método Delphi, los resultados se encuentran en el [documento compartido](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit?usp=sharing)
+
