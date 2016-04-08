@@ -28,10 +28,10 @@ Se establecieron los siguientes objetivos de mejora con sus respectivas métrica
 
 | **Objetivos de mejora del Equipo** | **Métrica** |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
-| Mejorar el seguimiento de tareas, actividades, compromisos y responsables. (Estrella de mar Ciclo 2) | <ul><li>Número de reuniones diarias durante el ciclo.</li><li>Reuniones de seguimiento diarias durante todo el ciclo, con la participación de todos los integrantes.</li></ul> |
-| Mejorar la Planeación. Realizar una planeación detallada en el Team. (Estrella de mar Ciclo 2) | Disminuir Misceláneos |
+| Mejorar el seguimiento de tareas, actividades, compromisos y responsables. (Estrella de mar Ciclo 2) | <ul><li>>= a 6 reuniones en el ciclo 3.</li><li>Reuniones de seguimiento diarias durante todo el ciclo, con la participación de todos los integrantes.</li></ul> |
+| Mejorar la Planeación. Realizar una planeación detallada en el Team. (Estrella de mar Ciclo 2) | Disminuir Misceláneos en un 35% |
 | Potenciar en el grupo los conocimientos sobre las tecnologías, arquitectura y herramientas utilizadas; apoyados en la experiencia de cada integrante con el fin de realizar  capacitaciones internas. | <ul><li>Encuestas con retroalimentación de las capacitaciones.</li><li>Porcentaje de cumplimiento en la implementación de los requerimientos de cada integrante.</li></ul>|
-| Mejorar la calidad de lo que se produce mediante el control de la deuda técnica e indicador de cubrimiento. | <ul><li>Disminuir deuda técnica</li><li>Indicador de Cubrimiento</li></ul> |
+| Mejorar la calidad de lo que se produce mediante el control de la deuda técnica e indicador de cubrimiento. | <ul><li>Disminuir deuda técnica al 70% en front y back</li><li>Indicador de Cubrimiento</li></ul> |
 
 # Estrategia
 
