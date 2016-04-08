@@ -43,7 +43,7 @@ Realizamos una estimación inicial de la implementación de los requerimientos u
 
 * **Valor para el cliente**: Se planteó hacer dos entregables importantes al clientes. Para el ciclo 3 , entregar la una nueva funcionalidad para la solicitud de nuevos proyectos . Finalmente para el ciclo 4, el envío de correos y la generación de blogs por parte de los usuarios.
 
-* **Estimación**: A partir de la estimación de cálculo un promedio de horas diarias de trabajo con los requerimientos de cada ciclo, teniendo como objetivo para el equipo un trabajo diario de 3 horas aproximadamente.
+* **Estimación**: A partir de la estimación de cálculo un promedio de horas diarias de trabajo con los requerimientos de cada ciclo, teniendo como objetivo para el equipo un trabajo diario de 3 horas aproximadamente.![image](https://cloud.githubusercontent.com/assets/2312513/14370914/f7d553a8-fcf7-11e5-9538-2610b36465bf.png)
 
 * **Mitigación de Riesgos**: Teniendo en cuenta los riegos se asignaron menos requerimientos al ciclo tres con el fin de poder dedicar tiempo a la curva de aprendizaje en la generación de pruebas a nivel de frontEnd y a la reducción de la deuda técnica.
 
