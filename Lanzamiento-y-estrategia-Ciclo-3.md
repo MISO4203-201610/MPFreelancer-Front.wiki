@@ -58,10 +58,6 @@ Teniendo en cuenta los resultados de ciclos anteriores, se establece el siguient
    * **Cobertura de pruebas**: Los miembros del equipo se comprometen a que la cobertura al finalizar el ciclo será del 70%.
    * **Revisión y corrección de issues**: Similar al ciclo anterior, cada miembro tomará 5 issues los cuales deberá resolver en el transcurso del ciclo.
 
-* Respecto a temas de versionamiento se define:
-
-  * Debido a inconvenientes en el ciclo anterior, el último día en el que se pueden subir cambios será el día domingo, esto para que el lunes se pueda realizar el proceso de merge a la rama master y creación de documentos de análisis.
-
 ## Replanteamiento de los riesgos
 
 De acuerdo a los riesgos identificados en el ciclo No. 2, el desarrollo global del producto y las características del equipo de trabajo se replantea el plan de riesgo del ciclo No. 3 de la siguiente manera:
