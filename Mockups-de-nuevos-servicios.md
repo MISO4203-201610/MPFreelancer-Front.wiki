@@ -1,10 +1,9 @@
-#Presentación de mockups de nuevos servicios
+## Presentación de mockups de nuevos servicios
 
 
-## Mockup No. 2 - Project Sponsor - Alex Chacón
+### Mockup No. 2 - Project Sponsor - Alex Chacón
 
-
-### Consideraciones generales:
+** Consideraciones generales:**
 
 * Diseño de la vista de proyectos: Cómo se verán la lista de los proyectos ? aparecerán los skills que se requieren? O esto se podrá ver ingresando al proyecto?
 * Diseño de botón el cual permita conocer el listado de usuarios que cumplen con los requisitos. Este botón se podrá encontrar en la lista de proyectos? O ingresando al detalle de este?
