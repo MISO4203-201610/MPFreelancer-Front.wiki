@@ -52,4 +52,45 @@
 >         “idAgreement” : 8
 >     }
 
-* **Observaciones**: Se deberá crear un nuevo registro en la entidad AgreementEntity y se deberá desarrollar la lógica de negocio necesaria para el envío del correo,
+* **Observaciones**: Se deberá crear un nuevo registro en la entidad AgreementEntity y se deberá desarrollar la lógica de negocio necesaria para el envío del correo.
+
+![Mockup No. 3](img/mockupNo3.png)
+
+
+**GET** /m-p-freelancer-api/api/curriculums/:**idFreelancer**
+* **Descripción**: Retorna el curriculum asociado al freelancer con identificador idFreelancer
+* **Parámetros (parámetros por url)**:
+   * **idFreelancer**: Identificador del freelancer
+* **Retorno ejemplo**
+>    {
+>        “profile” : “Profile name”,
+>        “identification”: “80002346”,
+>        “email” : “freelancer.name.1@gmail.com”,
+>        “mobile” : “3158564523”,
+>    }
+* **Observaciones**: La entidad, CurriculumsEntity contiene toda la información solicitada
+
+**GET** /m-p-freelancer-api/api/educations/:**idFreelancer**
+* **Descripción**: Retorna todos los registros de formación asociados al freelancer con identificador idFreelancer
+* **Parámetros (parámetros por url)**:
+    * **idFreelancer**: Identificador del freelancer
+* **Retorno ejemplo**
+> 		[
+> 		{
+> 			“startDate” : “2015/03/01”,
+> 			“endDate”: “2016/03/01”,
+> 			“institution” : “Andes University”,
+> 			“title” : “Master degree”,
+> 			“description” : “Master”
+> },
+> {
+> 			“startDate” : “2014/03/01”,
+> 			“endDate”: “2015/03/01”,
+> 			“institution” : “Andes University”,
+> 			“title” : “Pregrade degree”,
+> 			“Description” : “System engineering”
+> }
+> ]
+
+* **Observaciones**: La entidad, EducationEntity contiene toda la información solicitada
+
