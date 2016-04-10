@@ -11,3 +11,4 @@
 * ¿Cómo y en donde se verá el estado tanto para el freelancer como para el project sponsor de las solicitudes? 
 * ¿Cómo verá el project sponsor las respuestas de los freelancers? Aparecerán filtrados por orden de llegada?
 * ¿Cómo acepta un project sponsor a un freelancer?
+
