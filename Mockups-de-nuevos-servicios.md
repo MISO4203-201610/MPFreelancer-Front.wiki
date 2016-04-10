@@ -1,7 +1,7 @@
-## Presentación de mockups de nuevos servicios
+# Presentación de mockups de nuevos servicios
 
 
-### Mockup No. 2 - Project Sponsor - Alex Chacón
+## Mockup No. 2 - Project Sponsor - Alex Chacón
 
 **Consideraciones generales:**
 
@@ -94,3 +94,53 @@
 
 * **Observaciones**: La entidad, EducationEntity contiene toda la información solicitada
 
+## Mockup 3 - Freelancer - Ernesto Nobmann
+
+* Cómo verá el freelancer sus nuevas notificaciones? Listado? Qué información tiene ese listado? Nombre del sponsor? Nombre del proyecto? Skills los cuales hicieron match?
+* Cómo será la pantalla donde acepta o declina?
+* Cómo se enviará el monto a cobrar?
+
+![Mockup 3](https://cloud.githubusercontent.com/assets/2312513/14411585/4ab7ce86-ff12-11e5-83c0-03fbad8107cf.png)
+
+### Obtener Información
+
+* GET /m-p-freelancer-api/api/freelancers/invitations/:idFreelancer 
+* **Descripción**: Retorna toda la estructura de una invitación para un Freelancer.
+* **Parámetros** (parámetros por url):
+  * idFreelancer: Identificador del Freelancer
+* **Retorno Ejemplo**
+```json
+	[
+		{
+			"projectName" : "Proyecto Uniandes",
+			"sponsorName": "Ernesto Nobmann",
+			"description": "Diseñar mockups",
+			"Estado": "Invitado"
+		},
+		{
+			"projectName": "Proyecto Bose",
+			"sponsorName": "Fulanito",
+			"description": "Lorem Ipsum",
+			"Estado": "Invitado"
+		}
+	]
+```
+* **Observaciones**: Todos los campos regresados deben ser de tipo String
+
+### Actualizar información
+
+* POST /m-p-freelancer-api/api/freelancers/invitations/:idFreelancer 
+* **Descripción**: Modifica la asociación realizada cambiando el estado dependiendo de la acción realizada. Si se acepta el estado deberá ser "Aceptado + Monto", si se rechaza el estado deberá se "Rechazado".
+parámetros (parámetros por url):
+  * idFreelancer: Identificador del Freelancer
+  * idAgreement: Identificador del Agreement (relación)
+* **Monto**: En caso de aceptar, se encontrará un valor entero por el valor de la propuesta, si se rechaza la propuesta este valor será 0.
+* **Acción**: Aceptado o rechazado.
+* **Retorno Ejemplo**:
+```json
+{
+	"successFlag" : "true",
+	"error": "",
+	"idAgreement" : 8
+}
+```
