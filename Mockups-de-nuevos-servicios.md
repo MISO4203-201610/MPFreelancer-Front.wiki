@@ -75,22 +75,22 @@
 * **Parámetros (parámetros por url)**:
     * **idFreelancer**: Identificador del freelancer
 * **Retorno ejemplo**
-> 		[
-> 		{
-> 			“startDate” : “2015/03/01”,
-> 			“endDate”: “2016/03/01”,
-> 			“institution” : “Andes University”,
-> 			“title” : “Master degree”,
-> 			“description” : “Master”
-> },
-> {
-> 			“startDate” : “2014/03/01”,
-> 			“endDate”: “2015/03/01”,
-> 			“institution” : “Andes University”,
-> 			“title” : “Pregrade degree”,
-> 			“Description” : “System engineering”
-> }
-> ]
+>     		[
+>     		{
+>     			“startDate” : “2015/03/01”,
+>     			“endDate”: “2016/03/01”,
+>     			“institution” : “Andes University”,
+>     			“title” : “Master degree”,
+>     			“description” : “Master”
+>     },
+>     {
+>     			“startDate” : “2014/03/01”,
+>     			“endDate”: “2015/03/01”,
+>     			“institution” : “Andes University”,
+>     			“title” : “Pregrade degree”,
+>     			“Description” : “System engineering”
+>     }
+>     ]
 
 * **Observaciones**: La entidad, EducationEntity contiene toda la información solicitada
 
