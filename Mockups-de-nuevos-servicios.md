@@ -20,20 +20,23 @@
 **GET** /m-p-freelancer-api/api/freelancers/project/: **idProject**
 * **Descripción**: Retorna todos los freelances que presentan los mismos skills definidos en el proyecto con identificador idProject
 * **Parámetros (parámetros por url)**:
-* * * idProject: Identificador del proyecto
-* Retorno ejemplo
-	[
-		{
-			“name” : “Freelancer name No. 1”,
-			“email”: “freelancer.name.1@gmail.com”,
-			“rate” : 8
-},
-{
-			“name” : “Freelancer name No. 2”,
-			“email”: “freelancer.name.1@gmail.com”,
-			“rate” : 7
-}
-]
+  * idProject: Identificador del proyecto
+* **Retorno ejemplo**
+
+>     [
+>     		{
+>     			“name” : “Freelancer name No. 1”,
+>     			“email”: “freelancer.name.1@gmail.com”,
+>     			“rate” : 8
+>               },
+>               {
+>     			“name” : “Freelancer name No. 2”,
+>     			“email”: “freelancer.name.1@gmail.com”,
+>     			“rate” : 7
+>               }
+>     ]
+
+
 * **Observaciones**: La entidad, FreelancerEntity no contiene el nombre del freelancer por lo tanto se debe considerar adicionar este campo en la entidad y llenarlo almomento del registro del usuario.  El campo email se puede extraer de la asociación de Freelancer y Curriculum
 
 
@@ -50,4 +53,3 @@ Retorno ejemplo
 }
 
 Observaciones: Se deberá crear un nuevo registro en la entidad AgreementEntity y se deberá desarrollar la lógica de negocio necesaria para el envío del correo,
-
