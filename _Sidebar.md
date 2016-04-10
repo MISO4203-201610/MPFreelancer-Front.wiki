@@ -22,4 +22,4 @@
 ## Ciclo 3
 
 * [Entregable: Lanzamiento y estrategia](Lanzamiento y estrategia Ciclo 3)
-* [Entregable: Mockup de nuevos servicios](Estrategia Ciclo 3 : Mockups de nuevos servicios)
+* [Entregable: Mockup de nuevos servicios](Mockups de nuevos servicios)
