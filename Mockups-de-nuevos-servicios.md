@@ -62,12 +62,14 @@
 * **Parámetros (parámetros por url)**:
    * **idFreelancer**: Identificador del freelancer
 * **Retorno ejemplo**
->    {
->        “profile” : “Profile name”,
->        “identification”: “80002346”,
->        “email” : “freelancer.name.1@gmail.com”,
->        “mobile” : “3158564523”,
->    }
+```
+    {
+        “profile” : “Profile name”,
+        “identification”: “80002346”,
+        “email” : “freelancer.name.1@gmail.com”,
+        “mobile” : “3158564523”,
+    }
+```
 * **Observaciones**: La entidad, CurriculumsEntity contiene toda la información solicitada
 
 **GET** /m-p-freelancer-api/api/educations/:**idFreelancer**
