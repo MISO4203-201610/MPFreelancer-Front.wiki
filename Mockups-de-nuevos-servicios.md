@@ -142,7 +142,7 @@
 
 ### Obtener Información
 
-* GET /m-p-freelancer-api/api/freelancers/invitations/:idFreelancer 
+* GET /m-p-freelancer-api/api/agreements/**:idFreelancer**/agreementsStatus1 
 * **Descripción**: Retorna toda la estructura de una invitación para un Freelancer.
 * **Parámetros** (parámetros por url):
   * idFreelancer: Identificador del Freelancer
