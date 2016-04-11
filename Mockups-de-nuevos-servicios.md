@@ -110,7 +110,7 @@
 ```
 * **Observaciones**: La entidad, CurriculumsEntity contiene toda la información solicitada
 
-**GET** /m-p-freelancer-api/api/educations/:**idFreelancer**
+**GET** /m-p-freelancer-api/api/educations/:**idFreelancer**/freelancer
 * **Descripción**: Retorna todos los registros de formación asociados al freelancer con identificador idFreelancer
 * **Parámetros (parámetros por url)**:
     * **idFreelancer**: Identificador del freelancer
