@@ -131,7 +131,7 @@
 
 ### Actualizar información
 
-* POST /m-p-freelancer-api/api/freelancers/invitations/:idFreelancer 
+* PUT /m-p-freelancer-api/api/freelancers/invitations/:idFreelancer 
 * **Descripción**: Modifica la asociación realizada cambiando el estado dependiendo de la acción realizada. Si se acepta el estado deberá ser "Aceptado + Monto", si se rechaza el estado deberá se "Rechazado".
 parámetros (parámetros por url):
   * **idFreelancer**: Identificador del Freelancer
