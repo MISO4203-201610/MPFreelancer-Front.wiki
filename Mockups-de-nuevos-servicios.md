@@ -17,7 +17,7 @@
 ![Mockup No. 2](img/mockupNo2.png)
 
 
-**GET** /m-p-freelancer-api/api/freelancers/**idProject**/totalSkills 
+**GET** /m-p-freelancer-api/api/freelancers/**:idProject**/totalSkills 
 * **Descripción**: Retorna todos los freelances que presentan los mismos skills definidos en el proyecto con identificador idProject
 * **Parámetros (parámetros por url)**:
   * idProject: Identificador del proyecto
