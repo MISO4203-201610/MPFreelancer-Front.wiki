@@ -23,7 +23,7 @@
   * idProject: Identificador del proyecto
 * **Retorno ejemplo**
 
->[
+> [
 >  {
 >    "id": 5,
 >    "name": "pf.gutierrez10",
@@ -70,7 +70,7 @@
 >    "blogEntries": [],
 >    "agreements": []
 >  }
->]
+> ]
 
 
 * **Observaciones**: La entidad, FreelancerEntity no contiene el nombre del freelancer por lo tanto se debe considerar adicionar este campo en la entidad y llenarlo almomento del registro del usuario.  El campo email se puede extraer de la asociación de Freelancer y Curriculum
