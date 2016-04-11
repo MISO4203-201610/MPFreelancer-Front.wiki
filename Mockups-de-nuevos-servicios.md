@@ -78,7 +78,7 @@
 * **Observaciones**: La entidad, FreelancerEntity no contiene el nombre del freelancer por lo tanto se debe considerar adicionar este campo en la entidad y llenarlo almomento del registro del usuario.  El campo email se puede extraer de la asociación de Freelancer y Curriculum
 
 
-**POST** /m-p-freelancer-api/api/agreements/**idFreelancer**/agreementsInvited/**idProject** 
+**POST** /m-p-freelancer-api/api/agreements/**:idFreelancer**/agreementsInvited/**:idProject** 
 * **Descripción**: Invita al freelancer identificado con el id idFreelancer a participar en el proyecto identificado con el id idProject. Esta acción deberá crear una nueva entreda en la entidad Agreement y deberá enviar un correo electrónico de notificación al freelancer invitado
 * **Parámetros (parámetros por url)**:
    * idProject: Identificador del proyecto
