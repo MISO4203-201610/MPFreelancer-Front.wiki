@@ -134,10 +134,10 @@
 * POST /m-p-freelancer-api/api/freelancers/invitations/:idFreelancer 
 * **Descripción**: Modifica la asociación realizada cambiando el estado dependiendo de la acción realizada. Si se acepta el estado deberá ser "Aceptado + Monto", si se rechaza el estado deberá se "Rechazado".
 parámetros (parámetros por url):
-  * idFreelancer: Identificador del Freelancer
-  * idAgreement: Identificador del Agreement (relación)
-* **Monto**: En caso de aceptar, se encontrará un valor entero por el valor de la propuesta, si se rechaza la propuesta este valor será 0.
-* **Acción**: Aceptado o rechazado.
+  * **idFreelancer**: Identificador del Freelancer
+  * **idAgreement**: Identificador del Agreement (relación)
+  * **Monto**: En caso de aceptar, se encontrará un valor entero por el valor de la propuesta, si se rechaza la propuesta este valor será 0.
+  * **Acción**: Aceptado o rechazado.
 * **Retorno Ejemplo**:
 ```json
 {
