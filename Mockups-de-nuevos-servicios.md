@@ -96,7 +96,7 @@
 
 
 **GET** /m-p-freelancer-api/api/curriculums/:**idFreelancer**/freelancer
-* **Descripción**: Retorna los curriculums asociados al freelancer con identificador idFreelancer
+* **Descripción**: Retorna todos los curriculums asociados al freelancer con identificador idFreelancer
 * **Parámetros (parámetros por url)**:
    * **idFreelancer**: Identificador del freelancer
 * **Retorno ejemplo**
