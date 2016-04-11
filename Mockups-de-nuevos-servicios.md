@@ -24,54 +24,54 @@
 * **Retorno ejemplo**
 ```
 
-> [
->  {
->    "id": 5,
->    "name": "pf.gutierrez10",
->    "rate": 1,
->    "bithday": "2016-03-01",
->    "skills": [
->      {
->        "id": 6,
->        "name": "Mysql",
->        "description": "Descripcion Mysql",
->        "skillLevel": "2",
->        "projects": [],
->        "freelancers": []
->      }
->    ],
->    "experiences": [],
->    "titles": [],
->    "blogEntries": [],
->    "agreements": []
->  },
->  {
->    "id": 6,
->    "name": "Freelancer 2",
->    "skills": [
->      {
->        "id": 5,
->        "name": "Java",
->        "description": "Descripcion Java",
->        "skillLevel": "1",
->        "projects": [],
->        "freelancers": []
->      },
->      {
->        "id": 8,
->        "name": "Rubby",
->        "description": "Descripcion Rubby",
->        "skillLevel": "4",
->        "projects": [],
->        "freelancers": []
->      }
->    ],
->    "experiences": [],
->    "titles": [],
->    "blogEntries": [],
->    "agreements": []
->  }
-> ]
+ [
+  {
+    "id": 5,
+    "name": "pf.gutierrez10",
+    "rate": 1,
+    "bithday": "2016-03-01",
+    "skills": [
+      {
+        "id": 6,
+        "name": "Mysql",
+        "description": "Descripcion Mysql",
+        "skillLevel": "2",
+        "projects": [],
+        "freelancers": []
+      }
+    ],
+    "experiences": [],
+    "titles": [],
+    "blogEntries": [],
+    "agreements": []
+  },
+  {
+    "id": 6,
+    "name": "Freelancer 2",
+    "skills": [
+      {
+        "id": 5,
+        "name": "Java",
+        "description": "Descripcion Java",
+        "skillLevel": "1",
+        "projects": [],
+        "freelancers": []
+      },
+      {
+        "id": 8,
+        "name": "Rubby",
+        "description": "Descripcion Rubby",
+        "skillLevel": "4",
+        "projects": [],
+        "freelancers": []
+      }
+    ],
+    "experiences": [],
+    "titles": [],
+    "blogEntries": [],
+    "agreements": []
+  }
+]
 
 ```
 
