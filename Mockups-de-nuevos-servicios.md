@@ -101,12 +101,45 @@
    * **idFreelancer**: Identificador del freelancer
 * **Retorno ejemplo**
 ```
-    {
-        “profile” : “Profile name”,
-        “identification”: “80002346”,
-        “email” : “freelancer.name.1@gmail.com”,
-        “mobile” : “3158564523”,
+[
+  {
+    "id": 21,
+    "profile": "Curriculum Profile",
+    "identification": "Curriculum Identification",
+    "email": "Curriculum email",
+    "mobile": "Curriculum Mobile",
+    "freelancer": {
+      "id": 5,
+      "name": "pf.gutierrez10",
+      "rate": 1,
+      "bithday": "2016-03-01",
+      "skills": [],
+      "experiences": [],
+      "titles": [],
+      "blogEntries": [],
+      "agreements": []
     }
+  },
+  {
+    "id": 22,
+    "profile": "Curriculum profile 2",
+    "identification": "Curriculum Identification 2",
+    "email": "Curriculum Email 2",
+    "mobile": "2222222",
+    "freelancer": {
+      "id": 5,
+      "name": "pf.gutierrez10",
+      "rate": 1,
+      "bithday": "2016-03-01",
+      "skills": [],
+      "experiences": [],
+      "titles": [],
+      "blogEntries": [],
+      "agreements": []
+    }
+  }
+]
+
 ```
 * **Observaciones**: La entidad, CurriculumsEntity contiene toda la información solicitada
 
