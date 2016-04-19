@@ -12,6 +12,7 @@ Se definieron las siguientes metas generales para cada semana:
     * 19 de Abril del 2016
 
 La fecha de verificación de hitos están acorde con el siguiente diagrama de Gant construido al inicio del proyecto.
+![Gant1](img/c3-1.png)
 
 ## Plan detallado
 
