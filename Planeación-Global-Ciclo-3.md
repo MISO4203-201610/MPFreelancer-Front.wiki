@@ -4,8 +4,14 @@
 Se definieron las siguientes metas generales para cada semana:
 
 * **Semana 1**: Se crearán mockups de las soluciones a desarrollar en el ciclo.
+** 7 de Abril del 2016
 * **Semana 2**: Se desarrollará la lógica de los requerimientos.
+** 12 de Abril del 2016
+** 13 de Abril del 2016
 * **Semana 3**: Se desarrollarán pruebas y documentación.
+** 19 de Abril del 2016
+
+La fecha de verificación de hitos están acorde con el siguiente diagrama de Gant construido al inicio del proyecto.
 
 ## Plan detallado
 
