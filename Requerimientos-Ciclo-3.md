@@ -1,0 +1,5 @@
+De acuerdo con la información y retroalimentación suministrada se revisaron los requerimientos y se priorizaron para el ciclo 3 aquellos que habilitan el ciclo de vida del proyecto, desde su creación, convocatoria por parte del project sponsor, aceptación o rechazo de la convocatoria por parte del freelancer y finalmente la selección del freelancer por parte del project sponsor.
+	
+Por otra parte se definieron para el ciclo 4 los requerimientos relacionados con el contacto entre project sponsor y el freelancer, notificaciones, mensajes y funcionalidades orientadas al administrador de la aplicación:
+
+* En el siguiente link se encuentran los requerimientos implementados tanto en el ciclo 3 como en ciclos anteriores, adicional del alcance para el último ciclo , [link](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit#gid=211085471).
