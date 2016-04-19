@@ -18,3 +18,10 @@ Se obtienen las siguientes métricas del producto al finalizar el ciclo 3:
 | R3 | Permitir al project sponsor decidir a quiénes invita a participar y les pide una cotización. | 100 %|
 | R4 | El freelancer puede aceptar o declinar la postulación a la solicitud. y enviar una cotización | 100 %|
 | R5 | El project sponsor puede ver la lista de freelancers que aceptaron su solicitud ver su cotización y seleccionar a uno sólo. | 100 %|
+
+
+
+A continuación se detalla el cumplimiento de pruebas tanto para Front como para Back
+
+* Cobertura del 55.4% en el Front _**(Objetivo propuesto al inicio del ciclo: 70%)**_
+* Cobertura del 62.4% en el Back _**(Objetivo propuesto al inicio del ciclo: 70%)**_
