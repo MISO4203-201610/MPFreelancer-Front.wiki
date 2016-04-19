@@ -19,6 +19,11 @@ Se obtienen las siguientes métricas del producto al finalizar el ciclo 3:
 | R4 | El freelancer puede aceptar o declinar la postulación a la solicitud. y enviar una cotización | 100 %|
 | R5 | El project sponsor puede ver la lista de freelancers que aceptaron su solicitud ver su cotización y seleccionar a uno sólo. | 100 %|
 
+* Análisis de la deuda técnica en el tiempo para el back en donde se evidencia que la falencia más grande del equipo de trabajo radica en aspectos de pruebas y aseguramiento de la calidad
+
+![img](img/c3-13.png)
+
+![img](img/c3-14.png)
 
 
 * A continuación se detalla el cumplimiento de pruebas tanto para Front como para Back
