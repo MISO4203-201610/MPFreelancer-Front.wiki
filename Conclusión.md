@@ -21,7 +21,7 @@ Se obtienen las siguientes métricas del producto al finalizar el ciclo 3:
 
 
 
-A continuación se detalla el cumplimiento de pruebas tanto para Front como para Back
+* A continuación se detalla el cumplimiento de pruebas tanto para Front como para Back
 
-* Cobertura del 55.4% en el Front _**(Objetivo propuesto al inicio del ciclo: 70%)**_
-* Cobertura del 62.4% en el Back _**(Objetivo propuesto al inicio del ciclo: 70%)**_
+    * Cobertura del 55.4% en el Front _**(Objetivo propuesto al inicio del ciclo: 70%)**_
+    * Cobertura del 62.4% en el Back _**(Objetivo propuesto al inicio del ciclo: 70%)**_
