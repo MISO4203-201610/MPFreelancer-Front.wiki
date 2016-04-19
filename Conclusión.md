@@ -38,7 +38,13 @@ Se obtienen las siguientes métricas del producto al finalizar el ciclo 3:
 * Reportar la productividad el equipo
 
 ### Reflexión estrella de mar
-Reflexión estrella de mar individual y grupal. Incluir una reflexión sobre:
+Reflexión estrella de mar individual y grupal.
+
+#### Empezar a hacer
+#### Hacer más de
+#### Continuar haciendo
+#### Dejar de hacer
+#### Hacer menos de
 
 * El control de cambios
 * La trazabilidad de los requerimientos
