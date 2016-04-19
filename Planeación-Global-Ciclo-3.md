@@ -4,7 +4,7 @@
 Se definieron las siguientes metas generales para cada semana:
 
 * **Semana 1**: Se crearán mockups de las soluciones a desarrollar en el ciclo.
-* *  7 de Abril del 2016
+* * 7 de Abril del 2016
 * **Semana 2**: Se desarrollará la lógica de los requerimientos.
 * *  12 de Abril del 2016
 * *  13 de Abril del 2016
