@@ -13,6 +13,7 @@ Se obtienen las siguientes métricas del producto al finalizar el ciclo 3:
 
 
 | R1 | Permitir al project sponsor crear un proyecto en el sistema en el que especifica los skills necesarios para la realización de este | 100 % |
+|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
 | R2 | Al momento en el que el project Sponsor crea un solicitud a través de un formulario con la información del proyecto, el sistema debe encontrar los freelancers que cumplen con los skills buscados y el project sponsor tiene un link para revisar esa información incluyendo la hoja de vida del freelancer. | 100 %|
 | R3 | Permitir al project sponsor decidir a quiénes invita a participar y les pide una cotización. | 100 %|
 | R4 | El freelancer puede aceptar o declinar la postulación a la solicitud. y enviar una cotización | 100 %|
