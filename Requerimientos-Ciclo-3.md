@@ -3,3 +3,4 @@ De acuerdo con la información y retroalimentación suministrada se revisaron lo
 Por otra parte se definieron para el ciclo 4 los requerimientos relacionados con el contacto entre project sponsor y el freelancer, notificaciones, mensajes y funcionalidades orientadas al administrador de la aplicación:
 
 * En el siguiente link se encuentran los requerimientos implementados tanto en el ciclo 3 como en ciclos anteriores, adicional del alcance para el último ciclo , [link](https://docs.google.com/spreadsheets/d/1khqj3nz06yL5oHMXlH3UGyN-Owms-OeNfm44bcYRPuk/edit#gid=211085471).
+* Adicional, en la siguiente página se puede conocer los [mockups](https://github.com/MISO4203-201610/MPFreelancer-Front/wiki/Mockups%20de%20nuevos%20servicios) realizados para la implementación.
