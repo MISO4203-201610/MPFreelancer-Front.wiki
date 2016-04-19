@@ -70,9 +70,11 @@ Reflexión estrella de mar individual y grupal.
 * No tener objetivos claros en las reuniones. Implementar los test de pruebas como última fase de desarrollo.
 * Planeación basada en juicio de expertos y cambiarla por el método Probe (Proxy Based Estimation). Ya existen datos suficientes para llevar a cabo buenas estimaciones utilizando este método.
 
-* El control de cambios
-* La trazabilidad de los requerimientos
-* La programación de las pruebas
+#### Consideraciones adicionales
+
+* _**El control de cambios**_: Todo cambio solicitado por el cliente o por el product owner deberá ser estimado por cuanto a su impacto en tiempo y costo. Adicionalmente todo cambio deberá ser priorizado de acuerdo a su relevancia y valor para el cliente
+* _**La trazabilidad de los requerimientos**_: Cada dos días se llevará a cabo un seguimiento del grado de avance de implementación de los requerimientos tanto del front como del back  
+* _**La programación de las pruebas**_: CAda nuevo requerimiento funcional deberá estar soportado por las siguientes pruebas: (i) Pruebas del Front, (ii) Back Service, (iii) Back API y  (iv) Back Logic
 
 ### Plan de mejora Ciclo No. 4
 
