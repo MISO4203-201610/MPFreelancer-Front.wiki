@@ -58,3 +58,5 @@ Preparar una presentación de 10 min donde se muestre:
 * Avance del producto: video o pantallazos de los requerimientos más importantes ya implementados
 * Objetivos para el ciclo 4 con respecto al producto.
 * Presentación breve de la reflexión de la estrella de mar (el punto más importante en cada elemento de la estrella).
+
+Se creó presentación en Prezi la cual puede ser vista en el siguiente [link](https://prezi.com/oxcjtxh4bt6g/software-designr/?utm_campaign=share&utm_medium=copy).
