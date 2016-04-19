@@ -41,9 +41,32 @@ Se obtienen las siguientes métricas del producto al finalizar el ciclo 3:
 Reflexión estrella de mar individual y grupal.
 
 #### Empezar a hacer
+
+* Solucionar dudas más rápidamente consultando con personas que tienen más conocimiento.
+* Retomar el Kanban como tablero de control y seguimiento de tareas. Aumentar las capacitaciones con el objetivo de resolver problemas y evitar esfuerzos individuales.
+* Dedicar un miembro del equipo de trabajo a la implementación de pruebas en el back y en el front con el objetivo
+* de mejorar la deuda técnica y la cobertura de pruebas
+
 #### Hacer más de
+
+* Planeación
+* Definir planes de acción para bajar la deuda técnica
+* Seguimiento diario y trabajo en pares.
+* Prototipos y mockups de los requerimientos funcionales con herramientas como Gliffy https://www.gliffy.com/ o
+* Ninja Mock http://ninjamock.com/
+
 #### Continuar haciendo
+
+* Trabajo de pares
+* Reuniones efectivas cortas con objetivos deἀ渄nidos. Asignación de trabajos basado en las habilidades de cada integrante. Pruebas locales satisfactorias antes de pasar a Github
+* Dividir el equipo de trabajo en dos frentes funcionales: (i) Back y (ii) Front
+
 #### Dejar de hacer
+
+* Reuniones
+* Trabajo individual sin compartir avances o socializar problemas resueltos.
+* Dos reuniones semanales. La reunión del domingo es poco efectiva. Sin embargo la reunión del día jueves es de alto impacto para el desarrollo del proyecto. Se promueve como buena práctica las reuniones informales, cortas y no planeadas para la resolución de dudas y problemas.
+
 #### Hacer menos de
 
 * El control de cambios
@@ -51,6 +74,10 @@ Reflexión estrella de mar individual y grupal.
 * La programación de las pruebas
 
 ### Plan de mejora Ciclo No. 4
+
+* No tener objetivos claros en las reuniones. Implementar los test de pruebas como última fase de desarrollo.
+* Planeación basada en juicio de expertos y cambiarla por el método Probe (Proxy Based Estimation). Ya existen datos suἀ渄cientes para llevar a cabo buenas estimaciones utilizando este método.
+
 
 * _**Crear un rol especializado para la ejecución de pruebas en el back y en el front**_. Actualmente la estrategia de división en dos equipos de trabajo independientes ha dado buenos resultados: (i) un equipo enfocado a las tareas de implementación del front y (ii) un equipo especializado en la implementación de los servicios del back. Por esta razón, se propone crear un nuevo equipo especializado en las tareas del aseguramiento de la calidad.
 
