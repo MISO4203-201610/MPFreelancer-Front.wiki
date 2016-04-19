@@ -18,7 +18,10 @@ La fecha de verificación de hitos están acorde con el siguiente diagrama de Ga
 
 ## Plan detallado
 
-Se definieron y asignaron actividades para cada miembro del equipo, toda esta planeación se encuentra en TeamWork.
+Se definieron y asignaron actividades para cada miembro del equipo, toda esta planeación se encuentra en TeamWork y se resume por medio del siguiente diagrama de Gant
+
+
+![Gant1](img/c3-2.png)
 
 ## Riesgos
 
