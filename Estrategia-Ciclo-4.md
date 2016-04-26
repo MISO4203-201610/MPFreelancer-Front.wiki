@@ -10,6 +10,8 @@ Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los
 
 Definir los milestones para cada semana (3 semanas) del ciclo 4 teniendo en cuenta las nuevas tareas de cálculo de costos
 
+![Milestones](img/c4-1.png)
+
 #Calidad
 
 Precisar cómo se va  a medir los costos de calidad.
