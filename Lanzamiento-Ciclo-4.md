@@ -1,5 +1,3 @@
-# Roles ciclo No. 4
-
 # Definición de roles y responsabilidades
 
 Se definen los siguientes roles y responsabilidades para cada miembro del grupo.
