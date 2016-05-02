@@ -66,6 +66,10 @@ Se realizan los cálculos de los tamaños estimados y las líneas de código est
 |  **MG**     |    0     |  0           |     **MG**     |  0  | 0      | **MG**     | 0| 0|
 |       |          |    _**940**_   |          |       | _**600**_   |   |  | _**2200**_|
 
+## Tamaños Totales estimados
+
+* **Front**: 940 LOCs
+* **Services + Back**:	2800 LOCs 
 
 # Riesgos
 
