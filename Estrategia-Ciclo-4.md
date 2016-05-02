@@ -39,6 +39,18 @@ Se presenta la siguiente tabla de tamaños relativos para cada uno de los frente
 |  Back     |    100     |          250            |     350     |     400     |    500          |
 
 
+## Clasificación de requerimientos
+Para los requerimientos identificados como desarrollables se estima su posible tamaño para cada uno de los frentes.
+
+|   Requerimiento    |     Front    |       Servicio        | Back |
+|:-----:|:-----------------------:|:------------------------:|:-----------:|:
+|  R6     |    G     |          G            |     G     |     
+|  R7     |    MP     |          P            |     M     |  
+|  R8     |    MP     |          P            |     M     |    
+|  R9     |    M     |          M            |     M     |    
+|  R10     |    M     |          M            |     M     |    
+|  R11     |    G     |          G            |     G    |    
+
 # Riesgos
 
 Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los de requerimientos.
