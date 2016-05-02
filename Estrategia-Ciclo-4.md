@@ -40,6 +40,7 @@ Se presenta la siguiente tabla de tamaños relativos para cada uno de los frente
 
 
 ## Clasificación de requerimientos
+
 Para los requerimientos identificados como desarrollables se estima su posible tamaño para cada uno de los frentes.
 
 |   Requerimiento    |     Front    |       Servicio        | Back |
@@ -50,6 +51,21 @@ Para los requerimientos identificados como desarrollables se estima su posible t
 |  R9     |    M     |          M            |     M     |    
 |  R10     |    M     |          M            |     M     |    
 |  R11     |    G     |          G            |     G    |    
+
+
+## Cálculo LOCS de acuerdo con la clasificación
+
+Se realizan los cálculos de los tamaños estimados y las líneas de código estimadas
+
+|   Front    |     Totales    |   LOCs | Servicios|Totales |LOCs |Back |Totales |LOCs |
+|:-----:|:----------:|:------------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:
+|  MP     |    2     |  40          |     MP     |  0  | 0      | MP     | 0| 0  |
+|  P     |     0     |  0           |     P     |   2  | 100    | P      | 0| 0|
+|  M     |    2     |   300         |     M     |   2  | 200    | M      | 4| 1400|
+|  G     |    2     |   600         |     G     |   2  | 300    | G      | 2| 800|
+|  MG     |    0     |  0           |     MG     |  0  | 0      | MG     | 0| 0|
+|       |          |    _**940**_   |          |       | _**600**_   |   |  | _**2200**_|
+
 
 # Riesgos
 
