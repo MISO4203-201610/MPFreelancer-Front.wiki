@@ -8,18 +8,23 @@ Se presenta la siguiente tabla de tamaños relativos para cada uno de los frente
 
 
 * Front
+
     * Muy pequeño: validación de campo.
     * Pequeño: crear campo con validación.
     * Mediano: crear de interfaz de la relación de una entidad
     * Grande: crear todos los campos de una entidad.
     * Muy grande: crear interfaz para crear una entidad y sus relaciones.
+
 * Services
+
     * Muy pequeño:agregar campo mapeado.
     * Pequeño: agregar una relación mapeada.
     * Mediano: crear conversor de una entidad.
     * Grande: crear operación de servicio.
     * Muy Grande: crear servicio CRUD de una entidad.
+
 * Back
+
     * Muy pequeño:agregar campo de entidad.
     * Pequeño: agregar una relación relación de una entidad.
     * Mediano: crear mapeo de una entidad.
