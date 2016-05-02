@@ -2,7 +2,12 @@
 
 ## Requerimientos funcional R6
 
-El sistema debe permitir que se establezca contacto entre un freelancer y un projectSponsor en el marco de un proyecto dado y que se encuentra en estado abierto. En esta comunicación el freelancer podrá preguntar cualquier aspecto relacionado con el proyecto y el projectSponsor podrá contestar (si quiere) las preguntas planteadas. El sistema deberá llevar un historial de la conversación
+El sistema debe permitir que se establezca contacto entre un freelancer y un projectSponsor en el marco de un proyecto dado y que se encuentra en estado abierto. En esta comunicación el freelancer podrá preguntar cualquier aspecto relacionado con el proyecto y el projectSponsor podrá contestar (si quiere) las preguntas planteadas. El sistema deberá llevar un historial de la conversación.
+
+![Disenio](img/Disenio1.png)
+
+![Disenio](img/Disenio2.png)
+
 
 ## Requerimientos funcional R7	
 
@@ -51,4 +56,3 @@ De igual manera el administrador puede habilitar o deshabilitar usuarios que ten
 ## Requerimientos funcional R11	
 
 El sistema debe permitir a los freelancers la opción de crear un blog. En el blog pueden colocar una descripción más detallada de sus habilidades y experiencia o simplemente publicar algún tema que le llame la atención.
-
