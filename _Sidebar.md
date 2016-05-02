@@ -31,7 +31,7 @@
 
 ## Ciclo 4
 * [Entregable: Lanzamiento](Lanzamiento Ciclo 4)
-* [Entregable: Estrategia](Estrategia Ciclo 4)
 * [Entregable: Requerimientos](Requerimientos Ciclo 4)
+* [Entregable: Estrategia](Estrategia Ciclo 4)
 * [Entregable: Planeación global](Planeación global Ciclo 4)
 * [Entregable: Diseño](Diseño Ciclo 4)
