@@ -81,6 +81,12 @@ Usando el método Probe, aplicando formulaciones para el cálculo de la regresi�
 
 
 
+|   Proyecto |     Tamaño LOCS|   Horas| Rango|%Rango |LPI= Estimado -Rango |UPI= Estimado +Rango
+|:-----:|:----------:|:------------:|:-----------:|:-----------:|:-----------:|:-----------:|:
+|  **Back**     |    2800     |  67          |     45     |  148%  | 21.66      | 112.21     |
+
+
+
 # Riesgos
 
 Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los de requerimientos.
