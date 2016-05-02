@@ -71,6 +71,16 @@ Se realizan los cálculos de los tamaños estimados y las líneas de código est
 * **Front**: 940 LOCs
 * **Services + Back**:	2800 LOCs 
 
+## Estimación de tiempo
+Usando el método Probe, aplicando formulaciones para el cálculo de la regresión lineal, obtenemos los siguientes datos:
+
+
+|   Proyecto |     Tamaño LOCS|   Horas| Rango|%Rango |LPI= Estimado -Rango |UPI= Estimado +Rango
+|:-----:|:----------:|:------------:|:-----------:|:-----------:|:-----------:|:-----------:|:
+|  **Front**     |    940     |  73          |     3.53     |  2054%  | 69.00      | 76.07     |
+
+
+
 # Riesgos
 
 Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los de requerimientos.
