@@ -80,11 +80,13 @@ Usando el método Probe, aplicando formulaciones para el cálculo de la regresi�
 |  **Front**     |    940     |  73          |     3.53     |  2054%  | 69.00      | 76.07     |
 
 
+![EstimacionFront](img/Estimacion1.png)
 
 |   Proyecto |     Tamaño LOCS|   Horas| Rango|%Rango |LPI= Estimado -Rango |UPI= Estimado +Rango
 |:-----:|:----------:|:------------:|:-----------:|:-----------:|:-----------:|:-----------:|:
 |  **Back**     |    2800     |  67          |     45     |  148%  | 21.66      | 112.21     |
 
+![EstimacionBack](img/Estimacion2.png)
 
 
 # Riesgos
