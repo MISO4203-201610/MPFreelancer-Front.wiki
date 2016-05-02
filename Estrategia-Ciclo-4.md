@@ -31,6 +31,48 @@ Se presenta la siguiente tabla de tamaños relativos para cada uno de los frente
     * Grande: crear operación de negocio.
     * Muy Grande: crear capas de negocio de una entidad.
 
+|Clasificación requerimientos (LOCS)|
+|:--------------------------------------------------------------------------------------------------------:|:
+|       |     Muy Pequeño (MP)    |       Pequeño (P)        | Mediano (M) | Grande (G) |  Muy Grande (MG) |
+|:-----:|:-----------------------:|:------------------------:|:-----------:|:----------:|:----------------:|:
+|       |     Líder del Grupo     |                          |             |            |                  |
+
+
+
+Clasificación requerimientos (LOCS)
+
+
+Muy pequeño
+(MP)
+Pequeño
+ (P)
+Mediano
+(M)
+Grande
+(G)
+Muy Grande
+(MG)
+Front
+20
+80
+150
+300
+450
+Services
+30
+50
+100
+150
+200
+Back
+100
+250
+350
+400
+500
+
+
+
 
 # Riesgos
 
