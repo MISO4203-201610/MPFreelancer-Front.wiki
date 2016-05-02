@@ -110,23 +110,23 @@ Definir los milestones para cada semana (3 semanas) del ciclo 4 teniendo en cuen
 
 Precisar cómo se va  a medir los costos de calidad.
 
-# Riesgos
+En la planeación del Ciclo No. 4 se definieron 3 etapas relacionadas con la calidad del producto:
 
-Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los de requerimientos.
+* Ciclo No. 4 Pruebas
+* Ciclo No. 4 Revisión y aseguramiento de calidad
+* Ciclo No. 4 Ajustes
 
-![Risk1](img/r1.png)
-![Risk2](img/r2.PNG)
-![Risk3](img/r3.PNG)
-![Risk4](img/r4.PNG)
-![Risk5](img/r5.PNG)
+Estas tres etapas serán ejecutadas en la semana No. 3 del ciclo con los siguientes detalles y características:
 
+## Ciclo No. 4 Pruebas
 
-# Milestones 
+![CostosDeCalidad](img/calidad1.png)
 
-Definir los milestones para cada semana (3 semanas) del ciclo 4 teniendo en cuenta las nuevas tareas de cálculo de costos
+## Ciclo No. 4 Revisión y aseguramiento de calidad
 
-![Milestones](img/c4-1.png)
+![CostosDeCalidad](img/calidad2.png)
 
-#Calidad
+## Ciclo No. 4 Ajustes
 
-Precisar cómo se va  a medir los costos de calidad.
+![CostosDeCalidad](img/calidad3.png)
+
