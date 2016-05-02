@@ -1,0 +1,8 @@
+|     Id     |                                                  Descripción                                       |
+|:------------------:|:---------------------------------------------------------------------------------------------:|
+|     R6    |  El sistema debe permitir que se establezca contacto entre un freelancer y un projectSponsor en el marco de un proyecto dado y que se encuentra en estado abierto. En esta comunicación el freelancer podrá preguntar cualquier aspecto relacionado con el proyecto y el projectSponsor podrá contestar (si quiere) las preguntas planteadas. El sistema deberá llevar un historial de la conversación     |
+|     R7    | Cuando un freelancer ha sido seleccionado por el sponsor para llevar a cabo para un servicio se le deberá notificar de la decisión vía correo electrónico. En este caso el proyecto deberá cambiar de estado a “Asignado y en ejecución”.  |
+|  R8 |               Cuando una solicitud de servicio cambia de estado a “Asignado y en ejecución” el sistema deberá notificar, vía correo electrónico, a los contratistas no seleccionados.             |
+| R9 |     El sistema debe ofrecer al administrador, el servicio de ver los usuarios registrados en la aplicación y sus roles.     |
+| R10 |      De igual manera el administrador puede habilitar o deshabilitar usuarios que tengan un comportamiento no apto en el marketplace.     |
+| R11 |     El sistema debe permitir a los freelancers la opción de crear un blog. En el blog pueden colocar una descripción más detallada de sus habilidades y experiencia o simplemente publicar algún tema que le llame la atención.     |
