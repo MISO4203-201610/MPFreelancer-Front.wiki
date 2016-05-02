@@ -2,6 +2,52 @@
 
 Estimar el tamaño y el esfuerzo para el nuevo ciclo como se explicó en clase utilizando los históricos propuestos con el punto adicional de su proyecto.
 
+## Tamaños relativos
+
+Se presenta la siguiente tabla de tamaños relativos para cada uno de los frentes de desarrollo (Front, Services y Back) resultado de estimaciones históricas de pasadas proyectos con las siguientes consideraciones:
+
+
+* Front
+    * Muy pequeño: validación de campo.
+    * Pequeño: crear campo con validación.
+    * Mediano: crear de interfaz de la relación de una entidad
+    * Grande: crear todos los campos de una entidad.
+    * Muy grande: crear interfaz para crear una entidad y sus relaciones.
+* Services
+    * Muy pequeño:agregar campo mapeado.
+    * Pequeño: agregar una relación mapeada.
+    * Mediano: crear conversor de una entidad.
+    * Grande: crear operación de servicio.
+    * Muy Grande: crear servicio CRUD de una entidad.
+* Back
+    * Muy pequeño:agregar campo de entidad.
+    * Pequeño: agregar una relación relación de una entidad.
+    * Mediano: crear mapeo de una entidad.
+    * Grande: crear operación de negocio.
+    * Muy Grande: crear capas de negocio de una entidad.
+
+
+# Riesgos
+
+Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los de requerimientos.
+
+![Risk1](img/r1.png)
+![Risk2](img/r2.PNG)
+![Risk3](img/r3.PNG)
+![Risk4](img/r4.PNG)
+![Risk5](img/r5.PNG)
+
+
+# Milestones 
+
+Definir los milestones para cada semana (3 semanas) del ciclo 4 teniendo en cuenta las nuevas tareas de cálculo de costos
+
+![Milestones](img/c4-1.png)
+
+#Calidad
+
+Precisar cómo se va  a medir los costos de calidad.
+
 # Riesgos
 
 Volver a valorar los riesgos teniendo en cuenta los cambios de integrantes y los de requerimientos.
