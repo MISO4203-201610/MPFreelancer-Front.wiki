@@ -8,6 +8,11 @@ El sistema debe permitir que se establezca contacto entre un freelancer y un pro
 
 ![Disenio](img/Disenio2.png)
 
+![Disenio](img/Disenio3.png)
+
+![Disenio](img/Disenio4.png)
+
+![Disenio](img/Disenio5.png)
 
 ## Requerimientos funcional R7	
 
