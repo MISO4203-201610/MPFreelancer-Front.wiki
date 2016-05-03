@@ -42,6 +42,13 @@ El sistema debe permitir a los freelancers la opción de crear un blog. En el bl
 
 El sistema debe permitir que se establezca contacto entre un freelancer y un projectSponsor en el marco de un proyecto dado y que se encuentra en estado abierto. En esta comunicación el freelancer podrá preguntar cualquier aspecto relacionado con el proyecto y el projectSponsor podrá contestar (si quiere) las preguntas planteadas. El sistema deberá llevar un historial de la conversación
 
+![Disenio](img/Disenio6.png)
+
+![Disenio](img/Disenio7.png)
+
+![Disenio](img/Disenio8.png)
+
+
 ## Requerimientos funcional R7	
 
 Cuando un freelancer ha sido seleccionado por el sponsor para llevar a cabo para un servicio se le deberá notificar de la decisión vía correo electrónico. En este caso el proyecto deberá cambiar de estado a “Asignado y en ejecución”.
