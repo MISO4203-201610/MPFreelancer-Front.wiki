@@ -173,7 +173,7 @@ El sistema debe permitir a los freelancers la opción de crear un blog. En el bl
 
 ![Disenio](img/Disenio13.png)
 
-Si bien, este es un objetio que se viene trabajando desde el ciclo No. 1. Se debe verificar que cuenta con las siguientes interfaces:
+Si bien, este es un objeto que se viene trabajando desde el ciclo No. 1. Se debe verificar que cuenta con las siguientes interfaces:
 
 
 **GET** /m-p-freelancer-api/api/blogs/
@@ -214,15 +214,12 @@ Si bien, este es un objetio que se viene trabajando desde el ciclo No. 1. Se deb
 * **Retorno ejemplo**
 ```
    {
-            "title" : "2016-10-18 19:23",
-            "content": true,
-            "subject": "Asunto de prueba",
-            "description": "Descripción de prueba"
-        }
+      "title" : "2016-10-18 19:23",
+      "content": true,
+      "subject": "Asunto de prueba",
+      "description": "Descripción de prueba"
+   }
 ```
-
-
-
  
 # Diseño relacionado con el Project Sponsor
 
@@ -233,7 +230,52 @@ El sistema debe permitir que se establezca contacto entre un freelancer y un pro
 
 ![Disenio](img/Disenio6.png)
 
+
+**GET** /m-p-freelancer-api/api/agreements/:idProject/agreementsStatusOpen
+* **Descripción**: Retorna todos los Agreements en estado Abierto para un proyecto dado
+* **Parámetros (parámetros por url)**:
+  * idProject: Identificador del proyecto
+* **Retorno ejemplo**
+```
+
+   [
+        {
+            "projectName" : "Proyecto Uniandes",
+            "sponsorName": "Ernesto Nobmann",
+            "description": "Diseñar mockups",
+            "Estado": "Invitado"
+        },
+        {
+            "projectName": "Proyecto Bose",
+            "sponsorName": "Fulanito",
+            "description": "Lorem Ipsum",
+            "Estado": "Invitado"
+        }
+    ]
+
+```
+
+
 ![Disenio](img/Disenio7.png)
+
+
+**POST** /m-p-freelancer-api/api/agreements/:idAgrement/response
+* **Descripción**: Mecanismo mediante el cual un project sponsor puede registrar respuestas asociadas a un Agreement 
+* **Parámetros (parámetros por url)**:
+  * idAgrement: Identificador del Agreement
+* **Parámetros (Body - Form-data)**:
+  * response: Descripción de la respuesta
+* **Retorno ejemplo**
+```
+  {
+    "successFlag": "true",
+    "error": "N/A"
+  }
+```
+
+
+* **Observaciones**: El sistema deberá asociar a la respuesta la fecha y hora del evento de registro.
+
 
 ![Disenio](img/Disenio8.png)
 
@@ -244,7 +286,52 @@ Cuando un freelancer ha sido seleccionado por el sponsor para llevar a cabo para
 
 ![Disenio](img/Disenio9.png)
 
+
+**GET** /m-p-freelancer-api/api/agreements/:idProject/agreementsFreelancer
+* **Descripción**: Retorna todos los Agreements para los cuales existe una cotización por parte de un freelancer
+* **Parámetros (parámetros por url)**:
+  * idProject: Identificador del proyecto
+* **Retorno ejemplo**
+```
+
+   [
+        {
+            "name" : "Nombre del freelancer",
+            "email": "Email del freelancer",
+            "rate": "Calificación global del freelancer",
+            "quota": "Cotización hecha por el freelancer"
+        },
+        {
+            "name" : "Nombre del freelancer",
+            "email": "Email del freelancer",
+            "rate": "Calificación global del freelancer",
+            "quota": "Cotización hecha por el freelancer"
+        },
+    ]
+
+```
+
+
 ![Disenio](img/Disenio10.png)
+
+
+**POST** /m-p-freelancer-api/api/agreements/:idProject/:idFreelancer/agreementsFreelancer
+* **Descripción**: Asigna un proyecto a un freelancer dado
+* **Parámetros (parámetros por url)**:
+  * idProject: Identificador del proyecto
+  * idFreelancer: Identificador del freelancer
+* **Retorno ejemplo**
+```
+
+   {
+    "successFlag": "true",
+    "error": "N/A"
+  }
+```
+
+
+* **Observaciones**: El agreement cambia de estado y se envían correo electrónicos
+
 
 
 ## Requerimientos funcional R8	
