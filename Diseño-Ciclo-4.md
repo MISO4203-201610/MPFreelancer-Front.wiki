@@ -48,6 +48,7 @@ De igual manera el administrador puede habilitar o deshabilitar usuarios que ten
 
 El sistema debe permitir a los freelancers la opción de crear un blog. En el blog pueden colocar una descripción más detallada de sus habilidades y experiencia o simplemente publicar algún tema que le llame la atención.
 
+![Disenio](img/Disenio13.png)
 
 # Diseño relacionado con el Project Sponsor
 
