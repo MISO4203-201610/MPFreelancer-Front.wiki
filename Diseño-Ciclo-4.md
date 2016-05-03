@@ -32,9 +32,6 @@ El sistema debe ofrecer al administrador, el servicio de ver los usuarios regist
 
 ```
 
-* **Observaciones**: La entidad, FreelancerEntity no contiene el nombre del freelancer por lo tanto se debe considerar adicionar este campo en la entidad y llenarlo almomento del registro del usuario.  El campo email se puede extraer de la asociación de Freelancer y Curriculum
-
-
 ## Requerimientos funcional R10	
 
 De igual manera el administrador puede habilitar o deshabilitar usuarios que tengan un comportamiento no apto en el marketplace.
