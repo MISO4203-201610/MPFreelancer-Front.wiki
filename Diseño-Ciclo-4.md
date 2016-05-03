@@ -9,8 +9,6 @@ El sistema debe ofrecer al administrador, el servicio de ver los usuarios regist
 
 **GET** /m-p-freelancer-api/api/users/
 * **Descripción**: Retorna todos los usuarios registrados en el sistema
-* **Parámetros (parámetros por url)**:
-  * idProject: Identificador del proyecto
 * **Retorno ejemplo**
 ```
 
