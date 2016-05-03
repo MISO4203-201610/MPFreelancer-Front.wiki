@@ -6,6 +6,68 @@ El sistema debe ofrecer al administrador, el servicio de ver los usuarios regist
 
 ![Disenio](img/Disenio11.png)
 
+
+**GET** /m-p-freelancer-api/api/users/**:idProject**/totalSkills 
+* **Descripción**: Retorna todos los usuarios registrados en el sistema
+* **Parámetros (parámetros por url)**:
+  * idProject: Identificador del proyecto
+* **Retorno ejemplo**
+```
+
+ [
+  {
+    "id": 5,
+    "name": "pf.gutierrez10",
+    "rate": 1,
+    "bithday": "2016-03-01",
+    "skills": [
+      {
+        "id": 6,
+        "name": "Mysql",
+        "description": "Descripcion Mysql",
+        "skillLevel": "2",
+        "projects": [],
+        "freelancers": []
+      }
+    ],
+    "experiences": [],
+    "titles": [],
+    "blogEntries": [],
+    "agreements": []
+  },
+  {
+    "id": 6,
+    "name": "Freelancer 2",
+    "skills": [
+      {
+        "id": 5,
+        "name": "Java",
+        "description": "Descripcion Java",
+        "skillLevel": "1",
+        "projects": [],
+        "freelancers": []
+      },
+      {
+        "id": 8,
+        "name": "Rubby",
+        "description": "Descripcion Rubby",
+        "skillLevel": "4",
+        "projects": [],
+        "freelancers": []
+      }
+    ],
+    "experiences": [],
+    "titles": [],
+    "blogEntries": [],
+    "agreements": []
+  }
+]
+
+```
+
+* **Observaciones**: La entidad, FreelancerEntity no contiene el nombre del freelancer por lo tanto se debe considerar adicionar este campo en la entidad y llenarlo almomento del registro del usuario.  El campo email se puede extraer de la asociación de Freelancer y Curriculum
+
+
 ## Requerimientos funcional R10	
 
 De igual manera el administrador puede habilitar o deshabilitar usuarios que tengan un comportamiento no apto en el marketplace.
