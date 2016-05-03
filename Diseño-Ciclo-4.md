@@ -16,17 +16,20 @@ El sistema debe ofrecer al administrador, el servicio de ver los usuarios regist
   {
     "name": "Fernando",
     "email": "pf.gutierrez10@gmail.com",
-    "rol": "Freelancer"
+    "rol": "Freelancer",
+    "enabled": true
   },
   {
     "name": "Camilo",
     "email": "pf.gutierrez10@gmail.com",
-    "rol": "Project Sponsor"
+    "rol": "Project Sponsor",
+    "enabled": true
   },
   {
     "name": "Nicolás",
     "email": "pf.gutierrez10@gmail.com",
-    "rol": "Project Sponsor"
+    "rol": "Project Sponsor",
+    "enabled": false
   }
 ]
 
@@ -37,6 +40,34 @@ El sistema debe ofrecer al administrador, el servicio de ver los usuarios regist
 De igual manera el administrador puede habilitar o deshabilitar usuarios que tengan un comportamiento no apto en el marketplace.
 
 ![Disenio](img/Disenio12.png)
+
+**POST** /m-p-freelancer-api/api/users/deshabilitar
+* **Descripción**: Deshabilita la entrada de un usuario al sistema
+* **Retorno ejemplo**
+```
+
+  {
+    "successFlag": "true",
+    "error": "N/A"
+  }
+
+```
+
+* **Observaciones**: La deshabilitación de un usuario deberá negar su ingreso al sistema. Esta acción implica una actualización de estado de usuario en Stormpath
+
+**POST** /m-p-freelancer-api/api/users/habilitar
+* **Descripción**: Habilita la entrada de un usuario al sistema
+* **Retorno ejemplo**
+```
+
+  {
+    "successFlag": "true",
+    "error": "N/A"
+  }
+
+```
+
+* **Observaciones**: La habilitación de un usuario previamente deshabilitado deberá permitir nuevamente su ingreso al sistema. Esta acción implica una actualización de estado en Stormpath
 
 # Diseño relacionado con el Freelancer
 
