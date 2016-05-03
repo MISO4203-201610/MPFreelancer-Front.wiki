@@ -77,7 +77,50 @@ El sistema debe permitir que se establezca contacto entre un freelancer y un pro
 
 ![Disenio](img/Disenio1.png)
 
+Actualmente ya existe un servicio que retorna todos los proyectos a los cuales un Freelancer ha sido invitado a cotizar. Sin embargo se sugiere verificar en el back end si los proyectos reportados al usuario están en estado Abierto
+
+
+**GET** /m-p-freelancer-api/api/agreements/:idFreelancer/agreementsStatusOpen
+* **Descripción**: Retorna todos los Agreements en estado Abierto
+* **Parámetros (parámetros por url)**:
+  * idFreelancer: Identificador del freelancer
+* **Retorno ejemplo**
+```
+
+   [
+        {
+            "projectName" : "Proyecto Uniandes",
+            "sponsorName": "Ernesto Nobmann",
+            "description": "Diseñar mockups",
+            "Estado": "Invitado"
+        },
+        {
+            "projectName": "Proyecto Bose",
+            "sponsorName": "Fulanito",
+            "description": "Lorem Ipsum",
+            "Estado": "Invitado"
+        }
+    ]
+
+```
+
 ![Disenio](img/Disenio2.png)
+
+
+**POST** /m-p-freelancer-api/api/agreements/:idAgrement/question
+* **Descripción**: Para un Agreements en estado Abierto e Freelancer puede hacer preguntas
+* **Parámetros (parámetros por url)**:
+  * idAgrement: Identificador del Agreement
+* **Parámetros (POST)**:
+  * subject: Asunto de la pregunta
+  * description: Descripción de la pregunta
+* **Retorno ejemplo**
+```
+  {
+    "successFlag": "true",
+    "error": "N/A"
+  }
+```
 
 ![Disenio](img/Disenio3.png)
 
