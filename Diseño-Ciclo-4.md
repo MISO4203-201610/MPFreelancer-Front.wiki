@@ -173,6 +173,57 @@ El sistema debe permitir a los freelancers la opción de crear un blog. En el bl
 
 ![Disenio](img/Disenio13.png)
 
+Si bien, este es un objetio que se viene trabajando desde el ciclo No. 1. Se debe verificar que cuenta con las siguientes interfaces:
+
+
+**GET** /m-p-freelancer-api/api/blogs/
+* **Descripción**: Retorna todas las entradas de blogs asociadas al usuario actualmente autenticado
+
+* **Retorno ejemplo**
+```
+ [
+        {
+            "title" : "2016-10-18 19:23",
+            "content": true,
+            "subject": "Asunto de prueba",
+            "description": "Descripción de prueba"
+        },
+        {
+            "title" : "2016-10-18 19:23",
+            "content": true,
+            "subject": "Asunto de prueba",
+            "description": "Descripción de prueba"
+        },
+        {
+            "title" : "2016-10-18 19:23",
+            "content": true,
+            "subject": "Asunto de prueba",
+            "description": "Descripción de prueba"
+        },
+    ]
+```
+
+
+**POST** /m-p-freelancer-api/api/blogs/
+* **Descripción**: Mecanismo mediante el cual un freelancer puede registrar una nueva entrada de su Blog 
+* **Parámetros (Body - Form-data)**:
+  * subject: Asunto del blog
+  * description: Descripción del blog
+  * content: Contenido del blog
+  * title: Título del blog
+* **Retorno ejemplo**
+```
+   {
+            "title" : "2016-10-18 19:23",
+            "content": true,
+            "subject": "Asunto de prueba",
+            "description": "Descripción de prueba"
+        }
+```
+
+
+
+ 
 # Diseño relacionado con el Project Sponsor
 
 
