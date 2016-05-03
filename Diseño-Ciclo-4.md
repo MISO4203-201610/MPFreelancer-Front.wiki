@@ -1,3 +1,17 @@
+# Diseño relacionado con el Administrador
+
+## Requerimientos funcional R9	
+
+El sistema debe ofrecer al administrador, el servicio de ver los usuarios registrados en la aplicación y sus roles.
+
+![Disenio](img/Disenio11.png)
+
+## Requerimientos funcional R10	
+
+De igual manera el administrador puede habilitar o deshabilitar usuarios que tengan un comportamiento no apto en el marketplace.
+
+![Disenio](img/Disenio12.png)
+
 # Diseño relacionado con el Freelancer
 
 ## Requerimientos funcional R6
