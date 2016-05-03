@@ -111,7 +111,7 @@ Actualmente ya existe un servicio que retorna todos los proyectos a los cuales u
 * **Descripción**: Para un Agreements en estado Abierto e Freelancer puede hacer preguntas
 * **Parámetros (parámetros por url)**:
   * idAgrement: Identificador del Agreement
-* **Parámetros (POST)**:
+* **Parámetros (Body - Form-data)**:
   * subject: Asunto de la pregunta
   * description: Descripción de la pregunta
 * **Retorno ejemplo**
@@ -121,6 +121,10 @@ Actualmente ya existe un servicio que retorna todos los proyectos a los cuales u
     "error": "N/A"
   }
 ```
+
+
+* **Observaciones**: El sistema deberá asociar a la pregunta la fecha y hora del evento de registro.
+
 
 ![Disenio](img/Disenio3.png)
 
