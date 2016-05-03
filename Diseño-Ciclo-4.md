@@ -108,7 +108,7 @@ Actualmente ya existe un servicio que retorna todos los proyectos a los cuales u
 
 
 **POST** /m-p-freelancer-api/api/agreements/:idAgrement/question
-* **Descripción**: Para un Agreements en estado Abierto e Freelancer puede hacer preguntas
+* **Descripción**: Mecanismo mediante el cual un freelancer puede registrar preguntas asociadas a un Agreement 
 * **Parámetros (parámetros por url)**:
   * idAgrement: Identificador del Agreement
 * **Parámetros (Body - Form-data)**:
@@ -127,6 +127,41 @@ Actualmente ya existe un servicio que retorna todos los proyectos a los cuales u
 
 
 ![Disenio](img/Disenio3.png)
+
+
+
+**GET** /m-p-freelancer-api/api/agreements/:idAgrement/history
+* **Descripción**: Lista todo el historial de preguntas y respuestas asociadas a un Agreement
+* **Parámetros (parámetros por url)**:
+  * idAgrement: Identificador del Agreement
+
+* **Retorno ejemplo**
+```
+ [
+        {
+            "fecha" : "2016-10-18 19:23",
+            "pregunta": true,
+            "subject": "Asunto de prueba",
+            "description": "Descripción de prueba"
+        },
+        {
+            "fecha" : "2016-11-18 19:23",
+            "pregunta": false,
+            "subject": "",
+            "description": "Respuesta de prueba"
+        },
+        {
+            "fecha" : "2016-13-18 19:23",
+            "pregunta": true,
+            "subject": "Asunto de prueba",
+            "description": "Descripción de prueba"
+        },
+    ]
+```
+
+
+* **Observaciones**: Dependiendo del valor de la variable "pregunta" el Front End sabrá si se trata de una pregunta (true) o de na respuesta. Adicionalmente, el back deberá retornar este listado ordenado cronológicamente de menor a mayor por fecha de registro.
+
 
 ![Disenio](img/Disenio4.png)
 
