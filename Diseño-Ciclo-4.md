@@ -53,6 +53,11 @@ El sistema debe permitir que se establezca contacto entre un freelancer y un pro
 
 Cuando un freelancer ha sido seleccionado por el sponsor para llevar a cabo para un servicio se le deberá notificar de la decisión vía correo electrónico. En este caso el proyecto deberá cambiar de estado a “Asignado y en ejecución”.
 
+![Disenio](img/Disenio9.png)
+
+![Disenio](img/Disenio10.png)
+
+
 ## Requerimientos funcional R8	
 
 Cuando una solicitud de servicio cambia de estado a “Asignado y en ejecución” el sistema deberá notificar, vía correo electrónico, a los contratistas no seleccionados.
