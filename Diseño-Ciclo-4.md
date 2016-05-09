@@ -287,7 +287,7 @@ Cuando un freelancer ha sido seleccionado por el sponsor para llevar a cabo para
 ![Disenio](img/Disenio9.png)
 
 
-**GET** /m-p-freelancer-api/api/agreements/:idProject/agreementsFreelancer
+**GET** /m-p-freelancer-api/api/agreements/:idProject/agreementsProject
 * **Descripción**: Retorna todos los Agreements para los cuales existe una cotización por parte de un freelancer
 * **Parámetros (parámetros por url)**:
   * idProject: Identificador del proyecto
