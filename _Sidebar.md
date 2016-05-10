@@ -35,3 +35,4 @@
 * [Entregable: Estrategia](Estrategia Ciclo 4)
 * [Entregable: Planeación global](Planeación global Ciclo 4)
 * [Entregable: Diseño](Diseño Ciclo 4)
+* [Entregable: Conclusión](Conclusión Ciclo 4)
