@@ -32,6 +32,12 @@ Porcentaje de requerimientos completados: 66%
 
 # Métricas del proceso
 
+#### Métricas del equipo definidas en el ciclo 4
+
+#### Análisis de valor ganado
+
+#### Productividad del equipo
+
 # Reflexión estrella de mar
 
 #### Empezar a hacer
@@ -40,6 +46,7 @@ Porcentaje de requerimientos completados: 66%
 * Retomar el Kanban como tablero de control y seguimiento de tareas.
 * Dedicar un miembro del equipo de trabajo a la implementación de pruebas en el back y en el front con el objetivo de mejorar la deuda técnica y la cobertura de pruebas
 * Tener un seguimiento mucho más fuerte sobre los avances de cada miembro del equipo.
+* Control absoluto sobre la integración de los nuevos miembros y llevar un seguimiento muy riguroso para garantizar que se acoplen de la mejor manera posible.
 
 #### Hacer más de
 
@@ -48,6 +55,7 @@ Porcentaje de requerimientos completados: 66%
 * Seguimiento diario y trabajo en pares.
 * Aumentar las capacitaciones con el objetivo de resolver problemas y evitar esfuerzos individuales.
 * Prototipos y mockups de los requerimientos funcionales con herramientas como Gliffy https://www.gliffy.com/ o Ninja Mock http://ninjamock.com/
+* Mantener un control mucho más estricto sobre Travis para garantizar un control de cambios adecuado.
 
 #### Continuar haciendo
 
