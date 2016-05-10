@@ -52,7 +52,8 @@ Porcentaje de requerimientos completados: 66%
 #### Continuar haciendo
 
 * Trabajo de pares
-* Reuniones efectivas cortas con objetivos definidos. Asignación de trabajos basado en las habilidades de cada integrante. * * Pruebas locales satisfactorias antes de pasar a Github
+* Reuniones efectivas cortas con objetivos definidos. Asignación de trabajos basado en las habilidades de cada integrante.
+* Pruebas locales satisfactorias antes de pasar a Github.
 * Dividir el equipo de trabajo en dos frentes funcionales: (i) Back y (ii) Front
 
 #### Dejar de hacer
