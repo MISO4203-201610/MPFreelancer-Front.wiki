@@ -9,9 +9,9 @@
 Capa | # de Lineas
 ------------ | -------------
 Front | 0
-Servicios | 0
-Back | 0
-Pruebas | 0
+Servicios | 325
+Back | 1.162
+Pruebas | 1.308
 
 #### Porcentaje requerimientos completados
 
