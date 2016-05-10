@@ -1,6 +1,6 @@
 # Análisis resultados encuestas individuales
 
-- Nicolás Bonet.
+* [Nicolás Bonet](análisis nicolás bonet)
 
 # Métricas del producto
 
