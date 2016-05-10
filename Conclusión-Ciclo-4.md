@@ -8,7 +8,7 @@
 
 Capa | # de Lineas
 ------------ | -------------
-Front | 0
+Front | 615
 Servicios | 325
 Back | 1.162
 Pruebas | 1.308
