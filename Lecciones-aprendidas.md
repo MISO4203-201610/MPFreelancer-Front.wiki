@@ -7,7 +7,7 @@
 
 * La estrategia para distribuir tareas separando back y front tiene algunos problemas debido a que como los tiempos de los miembros del equipo son desiguales hay momentos en los que es difícil ajustar la sincronización entre ambas capas.
 * No puede repetirse el hecho de tener miembros en el equipo con un ambiente no funcional.
-* Faltó aclarar desde un comienzo una política clara sobre el control de cambios para saber con claridad que hacer en casos como el que nos enfrentamos a lo largo del ciclo, teniendo el proyecto de back problemas en las pruebas.
+* Faltó aclarar desde un comienzo una política clara sobre el control de cambios para saber con claridad que hacer en casos como el que nos enfrentamos a lo largo del ciclo, teniendo el proyecto de back con problemas en las pruebas.
 
 # Generales del equipo
 
