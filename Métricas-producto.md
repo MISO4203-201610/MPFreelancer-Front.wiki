@@ -1,3 +1,8 @@
+* [Líneas de código](#líneas-de-código)
+* [Análisis de requerimientos](#análisis-de-requerimientos)
+* [Pruebas](#pruebas)
+* [Calidad](#calidad)
+
 # Líneas de código
 
 Totalizar las líneas de código incluidas en el ciclo No. 4.
