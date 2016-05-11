@@ -72,11 +72,13 @@ Estos datos están soportados por la siguiente información tomada del Teamwork:
 
 * _**Costos de calidad para la corrección de defectos**_: Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
 
-    * Fernanda Calderón:
-    * Camilo Niño:
-    * Nicolás Bonet:
+    * Fernanda Calderón: 1 Hora 02 Minutos
+    * Camilo Niño: 2 Horas 20 Minutos
+    * Nicolás Bonet: 2 Horas 30 Minutos
     * Alex Chacón: 9 Horas 20 Minutos
- 
+
+> _**Total de inversión en la corrección de defectos: 15 horas y 12 minutos**_
+
 Estos datos están soportados por la siguiente información tomada del Teamwork:
 
 
