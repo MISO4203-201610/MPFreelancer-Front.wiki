@@ -18,7 +18,7 @@
 # De los individuos y roles
 
 * Los integrantes hicieron una labor adecuada en los roles asignados para cada uno.
-* Es importante definir un nuevo rol en donde la labor principal sea encargarse del control de calidad del software, para no tener trabajo en este aspecto desde todos los frentes, lo que conlleva a problemas de sincronización y completitud.
+* Es importante definir un nuevo rol en donde la labor principal sea encargarse del control de calidad del software, para no tener trabajo en este aspecto desde todos los integrantes, lo que conlleva a problemas de sincronización y completitud. Esto se tenía previsto pero la reducción en el número de miembros afecto su implementación.
 
 # Del curso
 
