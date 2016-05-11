@@ -58,7 +58,8 @@ De ser completadas estas metas lograría cumplir a cabalidad con los objetivos d
 
 Luego de haber organizado las listas de tareas de todos las actividades, el trabajo a realizar se organizará dentro de estas listas asignando tareas específicas a cada miembro. La información detallada de las tareas asignadas a cada miembro tiene su representación en la primera hoja del siguiente documento.
 
-![Image](img/i3.PNG)
+[![Image](img/i3.PNG)](https://drive.google.com/open?id=0B6wIrnz4NgCLTE42VFFrVjEyZ28)
+
 
 
 El seguimiento a estos procesos se hará mediante el registro individual de los tiempos de cada integrante para desarrollar cada tarea y dando por cumplida cada asignación. 
@@ -106,4 +107,3 @@ Finalmente comparamos el tiempo estimado con el gastado para medir la productivi
 ![Image](img/i6.PNG)
 
 Dándonos una desviación de _**0,08%**_ es decir, una productividad de _**99,917%.**_
-
