@@ -50,10 +50,13 @@ Reportar el porcentaje de requerimientos completos implementados
 El desarrollo de las pruebas se planeó y ejecutó de forma independiente para el Front End y el Back End. Los resultados de esta etapa de desarrollo fueron los siguientes:
 
 ### Planeación y ejecución de pruebas
+![Test](img/testBE2.PNG)
 
 * _**Front end**_
+![Test](img/testFE1.PNG)
 
 * _**Back end**_
+![Test](img/testBE1.PNG)
 
 ### Cubrimiento de pruebas
 
