@@ -89,4 +89,21 @@ El resumen del seguimiento diario del porcentaje de tareas completadas durante u
 | 09/05/2016| 84,87%| 84,87%|
 | 10/05/2016| 100,00%| 98,17%|
 
+![Image](img/i4.PNG)
+
+Demostrando que el la asignación de trabajo en equipo y no por persona disminuyó el valor ganado en el ciclo, aunque al finalizar existieron tareas sin completar, esta es una relación del estado de las tareas y su estimación en minutos:
+
+![Image](img/i5.PNG)
+
 # Productividad del equipo
+
+Finalmente comparamos el tiempo estimado con el gastado para medir la productividad:
+
+| | Count of Billable Minutes| Sum of Time Estimate|
+|--------|---|---|
+| Total| 108| 13090|
+
+![Image](img/i6.PNG)
+
+Dándonos una desviación de _**0,08%**_ es decir, una productividad de _**99,917%.**_
+
