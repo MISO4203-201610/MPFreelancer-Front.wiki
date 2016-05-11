@@ -71,12 +71,9 @@ El resumen del seguimiento diario del porcentaje de tareas completadas durante u
 
 
 |Due Date| VP| VG|
-|-|-|-|
+|--------|---|---|
+| 09/04/2016| 1,99%| 1,99%|
 
-| 09/04/2016
-| 1,99%
-| 1,99%
-|
 | 10/04/2016
 | 5,19%
 | 5,19%
