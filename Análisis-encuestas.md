@@ -7,6 +7,8 @@
 
 ## Fernanda Calderón
 
+id | Descripcion
+------------ | -------------
 ![imagen](img/fer.png) | Análisis
 
 
