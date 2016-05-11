@@ -4,7 +4,7 @@
 * [Dejar de hacer](#-dejar-de-hacer)
 * [Hacer menos de](#-hacer-menos-de)
 
-Antes de detallar todas las aristas del análisis de estrella de mar es importante analizar dos aspectos relevantes en el trabajo en equipo:
+Antes de detallar todas las aristas del análisis de estrella de mar es importante analizar dos aspectos relevantes derivados de este mismo análisis:
 
 * _**Continuar haciendo**_: Pedir ayuda a los miembros del equipo si por alguna coyuntura de tiempo o conocimiento de la tecnología no se pueden llevara a cabo las tareas asignadas.
 
