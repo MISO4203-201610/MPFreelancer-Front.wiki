@@ -50,11 +50,26 @@ Reportar los costos de calidad
 
 * _**Costos de calidad para la prevención de defectos**_: Costos asociados a las actividades de revisión de código, inspección de código y elaboración de pruebas:
 
-    * Fernanda Calderón:
-    * Camilo Niño:
-    * Nicolás Bonet:
-    * Alex Chacón:
- 
+    * Fernanda Calderón: 3 Horas 53 Minutos
+    * Camilo Niño: 7 Horas 34 Minutos
+    * Nicolás Bonet: 6 Horas 30 Minutos
+    * Alex Chacón: 6 Horas 15 Minutos
+
+> _**Total de inversión en la prevención de defectos: 24 horas y 12 minutos**_
+
+Estos datos están soportados por la siguiente información tomada del Teamwork:
+
+   > Costos de calidad para la prevención de defectos en el Backend 
+
+
+![Test](img/testBack.png)
+
+   > Costos de calidad para la prevención de defectos en el Frontend
+
+
+![Test](img/testFront.PNG)
+
+
 * _**Costos de calidad para la corrección de defectos**_: Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
 
     * Fernanda Calderón:
