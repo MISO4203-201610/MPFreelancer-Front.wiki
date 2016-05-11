@@ -48,6 +48,17 @@ Reportar el desarrollo y cubrimiento de las pruebas
 
 Reportar los costos de calidad
 
-* _**Costos de calidad para la prevención de defectos**_
+* _**Costos de calidad para la prevención de defectos**_: Costos asociados a las actividades de revisión de código, inspección de código y elaboración de pruebas:
 
-* _**Costos de calidad para la corrección de defectos**_
+    * Fernanda Calderón:
+    * Camilo Niño:
+    * Nicolás Bonet:
+    * Alex Chacón:
+ 
+* _**Costos de calidad para la corrección de defectos**_: Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
+
+    * Fernanda Calderón:
+    * Camilo Niño:
+    * Nicolás Bonet:
+    * Alex Chacón:
+ 
