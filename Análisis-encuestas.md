@@ -30,11 +30,20 @@ Los compañeros piden un poco más de trabajo para la solución de inconveniente
 
 * _**Aspectos específicos**_
 
-Solamente obtuve dos calificaciones en 4 para la calificación de preparación de material antes de las reuniones y el compañero desarrolla software de buen calidad. En el primer caso es algo que debo mejorar para poder tener absolutamente todo terminado antes de empezar las reuniones, mientras que el segundo item puede estar relacionado con los problemas que tuve para realizar el despliegue y el debido desarrollo.
+Solamente obtuve dos calificaciones en 4 para la calificación de preparación de material antes de las reuniones y el compañero desarrolla software de buen calidad. En el primer caso es algo que debo mejorar para poder tener absolutamente todo terminado antes de empezar las reuniones, mientras que el segundo ítem puede estar relacionado con los problemas que tuve para realizar el despliegue y el debido desarrollo.
 
 
 ## Alex Chacón
 
 ![imagen](img/alex.png)
-* Análisis
+* _**Opinión general**_
 
+Los comentarios fueron positivos y están acorde con el clima laboral y organizacional del equipo de desarrollo. La opinión más relevante está relacionada a la constancia en el trabajo. 
+
+* _**Elementos por mejorar**_
+
+Se recomiendan dos aspectos muy importantes: ser más estricto en las tareas de control y seguimiento y adoptar una metodología más formal y rígida.
+
+* _**Aspectos específicos**_
+
+Las calificaciones promedio oscilan entre 4 y 5 puntos. El aspecto específico mejor calificado por los compañeros fue la actitud positiva en el trabajo. Un punto adicional sobre los cual se mostró una notable mejoría, con respectos a los ciclos anteriores, está relacionado con el respeto y la flexibilidad mostrada ante las ideas de los demás. 
