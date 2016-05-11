@@ -22,20 +22,20 @@ La visión minimalista y práctica del desarrollo pudo haber ahorrado mucho tiem
 
 En particular se recomienda la organización del tiempo con el objetivo de avanzar tempranamente con los compromisos de trabajo. Esta conclusión se deduce a partir de los siguientes comentarios:
 
-    * Ser totalmente cumplido con los compromisos. 
-    * Mostrar avances más tempranamente. 
-    * Socializar más frecuentemente con los compañeros.
+* Ser totalmente cumplido con los compromisos. 
+* Mostrar avances más tempranamente. 
+* Socializar más frecuentemente con los compañeros.
 
 * _**Aspectos específicos**_
 
 Es importante tener en cuenta la puntualidad en las entregas y la organización del tiempo entre los compromisos laborales, académicos y personales.Esta conclusión se deduce a partir de los siguientes comentarios:
 
-    * Buena calidad en los entregables.
-    * Anticipación en las entregas.
-    * Hizo falta puntualidad en pocas reuniones.
-    * Buenos aportes en reuniones grupales.
-    * Ideas destacadas sobre el producto.
-    * Mínima preparación en las entregas.
+* Buena calidad en los entregables.
+* Anticipación en las entregas.
+* Hizo falta puntualidad en pocas reuniones.
+* Buenos aportes en reuniones grupales.
+* Ideas destacadas sobre el producto.
+* Mínima preparación en las entregas.
 
 ## Nicolás Bonet
 
