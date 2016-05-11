@@ -47,3 +47,7 @@ Reportar el desarrollo y cubrimiento de las pruebas
 #Calidad
 
 Reportar los costos de calidad
+
+* _**Costos de calidad para la prevención de defectos**_
+
+* _**Costos de calidad para la corrección de defectos**_
