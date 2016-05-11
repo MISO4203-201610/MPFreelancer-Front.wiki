@@ -1,3 +1,10 @@
+* [Empezar a hacer](#-empezar-a-hacer)
+* [Hacer más de](#-hacer-más-de)
+* [Continuar haciendo](#-continuar-haciendo)
+* [Dejar de hacer](#-dejar-de-hacer)
+* [Hacer menos de](#-hacer-menos-de)
+
+
 ## ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Gnome-emblem-default.svg/25px-Gnome-emblem-default.svg.png) Empezar a hacer
 
 * Reuniones de control y revisiones tempranas a problemas identificados con Travis.
