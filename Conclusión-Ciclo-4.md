@@ -1,6 +1,6 @@
 # Análisis resultados encuestas individuales
 
-* [Nicolás Bonet](análisis nicolás bonet)
+* [Análisis encuestas ciclo 4](https://github.com/MISO4203-201610/MPFreelancer-Front/wiki/An%C3%A1lisis%20encuestas)
 
 # Métricas del producto
 
