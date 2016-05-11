@@ -7,6 +7,10 @@
 
 ## Fernanda Calderón
 
+![imagen](img/fer.png) | # de Lineas
+------------ | -------------
+Front | 615
+
 ## Camilo Niño
 
 ## Nicolás Bonet
