@@ -58,10 +58,15 @@ Reportar los costos de calidad
 Estos datos están soportados por la siguiente información tomada del Teamwork:
 
    > Costos de calidad para la prevención de defectos en el Backend 
+
+
 ![Test](img/testBack.png)
 
    > Costos de calidad para la prevención de defectos en el Frontend
+
+
 ![Test](img/testFront.PNG)
+
 
 * _**Costos de calidad para la corrección de defectos**_: Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
 
