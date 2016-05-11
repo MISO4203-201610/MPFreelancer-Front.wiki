@@ -4,16 +4,16 @@ Totalizar las líneas de código incluidas en el ciclo No. 4.
 
 _**Lógica de negocio**_
 
-* Front end: 125 LOC
-* Back end Api: 78 LOC 
-* Back end Logic: 250 LOC
+* _Front end_: 125 LOC
+* _Back end Api_: 78 LOC 
+* _Back end Logic_: 250 LOC
 
 _**Pruebas**_
 
-* Front end: 125 LOC
-* Back end Api services: 26 LOC 
-* Back end Logic: 85 LOC
-* Back end Persistence: 99 LOC 
+* _Front end_: 125 LOC
+* _Back end Api services_: 26 LOC 
+* _Back end Logic_: 85 LOC
+* _Back end Persistence_: 99 LOC 
 
 
 _**Totalizacion lineas del producto**_
