@@ -16,6 +16,15 @@ _**Pruebas**_
 * Back end Persistence: 99 LOC 
 
 
+_**Totalizacion lineas del producto**_
+
+Capa | # de Lineas
+------------ | -------------
+Front | 615
+Servicios | 325
+Back | 1.162
+Pruebas | 1.308
+
 
 # Análisis de requerimientos
 
