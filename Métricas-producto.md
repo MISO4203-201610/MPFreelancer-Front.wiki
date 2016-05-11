@@ -52,10 +52,10 @@ El desarrollo de las pruebas se planeó y ejecutó de forma independiente para e
 ### Planeación y ejecución de pruebas
 ![Test](img/testBE2.PNG)
 
-* _**Front end**_
+* _**Front end**_: Tiempo total de implementación 13 Horas 49 Minutos 
 ![Test](img/testFE1.PNG)
 
-* _**Back end**_
+* _**Back end**_ : Tiempo total de implementación 10 Horas 23 Minutos 
 ![Test](img/testBE1.PNG)
 
 ### Cubrimiento de pruebas
