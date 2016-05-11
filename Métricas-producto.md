@@ -16,9 +16,9 @@ _**Pruebas**_
 * _Back end Persistence_: 99 LOC 
 
 
-_**Totalizacion lineas del producto**_
+_**Totalizacion lineas del producto en  todos los ciclos**_
 
-Capa | # de Lineas
+Capa | No. de Lineas
 ------------ | -------------
 Front | 615
 Servicios | 325
