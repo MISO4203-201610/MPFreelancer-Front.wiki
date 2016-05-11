@@ -1,12 +1,17 @@
+* [Líneas de código](#líneas-de-código)
+* [Análisis de requerimientos](#análisis-de-requerimientos)
+* [Pruebas](#pruebas)
+* [Calidad](#calidad)
+
 # Líneas de código
 
 Totalizar las líneas de código incluidas en el ciclo No. 4.
 
 _**Lógica de negocio**_
 
-* _Front end_: 125 LOC
-* _Back end Api_: 78 LOC 
-* _Back end Logic_: 250 LOC
+* _Front end_: 536 LOC
+* _Back end Api_: 154 LOC 
+* _Back end Logic_: 350 LOC
 
 _**Pruebas**_
 
@@ -42,13 +47,27 @@ Reportar el porcentaje de requerimientos completos implementados
 
 # Pruebas
 
-Reportar el desarrollo y cubrimiento de las pruebas
+El desarrollo de las pruebas se planeó y ejecutó de forma independiente para el Front End y el Back End. Los resultados de esta etapa de desarrollo fueron los siguientes:
+
+### Planeación y ejecución de pruebas
+
+* _**Front end**_
+
+* _**Back end**_
+
+### Cubrimiento de pruebas
+
+* _**Front end**_
+
+* _**Back end**_
 
 #Calidad
 
-Reportar los costos de calidad
+Los costos de calidad están divididos en prevención de defectos y corrección de defectos. Por un lado, para la primera categoría, se obtienen costos de  24 horas y 12 minutos. Por otro lado, se obtienen costos de 15 horas y 12 minutos. Esto nos deja un _**total de inversión de 39 horas y 24 minutos**_
 
-* _**Costos de calidad para la prevención de defectos**_: Costos asociados a las actividades de revisión de código, inspección de código y elaboración de pruebas:
+### Costos de calidad para la prevención de defectos
+
+Costos asociados a las actividades de revisión de código, inspección de código y elaboración de pruebas:
 
     * Fernanda Calderón: 3 Horas 53 Minutos
     * Camilo Niño: 7 Horas 34 Minutos
@@ -70,10 +89,25 @@ Estos datos están soportados por la siguiente información tomada del Teamwork:
 ![Test](img/testFront.PNG)
 
 
-* _**Costos de calidad para la corrección de defectos**_: Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
+### Costos de calidad para la corrección de defectos
 
-    * Fernanda Calderón:
-    * Camilo Niño:
-    * Nicolás Bonet:
-    * Alex Chacón:
- 
+Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
+
+    * Fernanda Calderón: 1 Hora 02 Minutos
+    * Camilo Niño: 2 Horas 20 Minutos
+    * Nicolás Bonet: 2 Horas 30 Minutos
+    * Alex Chacón: 9 Horas 20 Minutos
+
+> _**Total de inversión en la corrección de defectos: 15 horas y 12 minutos**_
+
+Estos datos están soportados por la siguiente información tomada del Teamwork:
+
+
+   > Costos asociados a la revisión y al aseguramiento de la calidad 
+
+![Test](img/repTest1.png)
+
+
+   > Costos asociados a la corrección de defectos 
+
+![Test](img/repTest2.png)
