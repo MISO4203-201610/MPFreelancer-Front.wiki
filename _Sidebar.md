@@ -36,6 +36,6 @@
 * [Entregable: Planeación global](Planeación global Ciclo 4)
 * [Entregable: Diseño](Diseño Ciclo 4)
 * [Entregable: Análisis encuestas](Análisis encuestas)
-* [Entregable: Análisis estrella de mar](Análisis estrella de mar)
 * [Entregable: Métricas producto](Métricas producto)
+* [Entregable: Estrella de mar](Estrella de mar)
 * [Entregable: Conclusión](Conclusión Ciclo 4)
