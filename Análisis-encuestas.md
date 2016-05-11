@@ -7,9 +7,8 @@
 
 ## Fernanda Calderón
 
-![imagen](img/fer.png) | # de Lineas
------------- | -------------
-Front | 615
+![imagen](img/fer.png) | Análisis
+
 
 ## Camilo Niño
 
