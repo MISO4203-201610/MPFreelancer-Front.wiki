@@ -77,3 +77,6 @@ Estos datos están soportados por la siguiente información tomada del Teamwork:
     * Nicolás Bonet:
     * Alex Chacón:
  
+
+![Test](img/repTest1.png)
+![Test](img/repTest2.png)
