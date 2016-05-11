@@ -14,8 +14,24 @@
 ## Camilo Niño
 
 ![imagen](img/camilo.png)
-* Análisis
+* _**Opinión general**_
 
+La visión minimalista y práctica del desarrollo pudo haber ahorrado mucho tiempo de desarrollos innecesarios. Aunque se cumplió con los requerimientos, hubo momentos en que no se pudo ser tan puntual en las reuniones por compromisos laborales y personales
+
+* _**Elementos por mejorar**_
+
+    * Ser totalmente cumplido con los compromisos. 
+    * Mostrar avances más tempranamente. 
+    * Socializar más frecuentemente con los compañeros.
+
+* _**Aspectos específicos**_
+
+    * Buena calidad en los entregables.
+    * Anticipación en las entregas.
+    * Hizo falta puntualidad en pocas reuniones.
+    * Buenos aportes en reuniones grupales.
+    * Ideas destacadas sobre el producto.
+    * Mínima preparación en las entregas.
 
 ## Nicolás Bonet
 
