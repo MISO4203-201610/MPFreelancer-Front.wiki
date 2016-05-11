@@ -47,7 +47,19 @@ Reportar el porcentaje de requerimientos completos implementados
 
 # Pruebas
 
-Reportar el desarrollo y cubrimiento de las pruebas
+El desarrollo de las pruebas se planeó y ejecutó de forma independiente para el Front End y el Back End. Los resultados de esta etapa de desarrollo fueron los siguientes:
+
+### Planeación y ejecución de pruebas
+
+* _**Front end**_
+
+* _**Back end**_
+
+### Cubrimiento de pruebas
+
+* _**Front end**_
+
+* _**Back end**_
 
 #Calidad
 
