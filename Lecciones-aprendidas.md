@@ -6,14 +6,13 @@
 # Estrategia de distribución de tareas
 
 * La estrategia para distribuir tareas separando back y front tiene algunos problemas debido a que como los tiempos de los miembros del equipo son desiguales hay momentos en los que es difícil ajustar la sincronización entre ambas capas. Por lo anterior, se debe pensar en mecanismos claros que permitan hacer pruebas de integración entre back y front desde etapas tempranas.
-* No puede repetirse el hecho de tener miembros en el equipo con un ambiente no funcional, es vital revisar y notificar en caso de encontrar problemas para poder solucionarlos adecuadamente.
 * Se debe seguir al pie de la letra la política sobre el control de cambios para saber con claridad que hacer en casos como el que nos enfrentamos a lo largo del ciclo por los inconvenientes producidos con Travis.
 
 # Generales del equipo
 
 * No debe sobrecargarse el trabajo para la última semana como se ha venido realizando durante este ciclo.
 * Falto algo de comunicación y participación en las reuniones, en parte debido a que las fechas del ciclo son de gran estrés académico y personal. Sin embargo, las herramientas demostraron ser las adecuadas cuando se necesito utilizarlas.
-* Las barreras tecnológicas deben ser prioridad y su resolución debe darse tan pronto como sea posible.
+* Las barreras tecnológicas deben ser prioridad y su resolución debe darse tan pronto como sea posible, no puede repetirse el hecho de tener miembros en el equipo con un ambiente no funcional, es vital revisar y notificar en caso de encontrar problemas para poder solucionarlos adecuadamente.
 
 # De los individuos y roles
 
