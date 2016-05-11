@@ -18,7 +18,7 @@ _**Pruebas**_
 
 _**Totalizacion lineas del producto en  todos los ciclos**_
 
-Capa | No. de Lineas
+Capa | No. de Líneas
 ------------ | -------------
 Front | 615
 Servicios | 325
