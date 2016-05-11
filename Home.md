@@ -9,12 +9,9 @@ Integrantes:
 * **María Fernanda Calderón**
   * mf.calderon@uniandes.edu.co
   * Código: 201528611
-* **Ernesto Nobmann Chávez**
-  * ef.nobmann10@uniandes.edu.co
-  * Código: 201522914
-* **Pedro Fernando Gutierrez**
-  * pf.gutierrez10@uniandes.edu.co
-  * Código: 201422712
+* **Nicolás Bonet Gonzalez**
+  * n.bonet2476@uniandes.edu.co
+  * Código: 201016546
 * **Johan Camilo Niño**
   * jc.nino11@uniandes.edu.co
   * Código: 201510262
