@@ -46,9 +46,11 @@ Reportar el desarrollo y cubrimiento de las pruebas
 
 #Calidad
 
-Reportar los costos de calidad
+Los costos de calidad están divididos en prevención de defectos y corrección de defectos. Por un lado, para la primera categoría, se obtienen costos de  24 horas y 12 minutos. Por otro lado, se obtienen costos de 15 horas y 12 minutos. Esto nos deja un _**total de inversión de 39 horas y 24 minutos**_
 
-* _**Costos de calidad para la prevención de defectos**_: Costos asociados a las actividades de revisión de código, inspección de código y elaboración de pruebas:
+### Costos de calidad para la prevención de defectos
+
+Costos asociados a las actividades de revisión de código, inspección de código y elaboración de pruebas:
 
     * Fernanda Calderón: 3 Horas 53 Minutos
     * Camilo Niño: 7 Horas 34 Minutos
@@ -70,7 +72,9 @@ Estos datos están soportados por la siguiente información tomada del Teamwork:
 ![Test](img/testFront.PNG)
 
 
-* _**Costos de calidad para la corrección de defectos**_: Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
+### Costos de calidad para la corrección de defectos
+
+Costos asociados a la corrección de defectos después de las revisiones de aseguramiento de calidad:
 
     * Fernanda Calderón: 1 Hora 02 Minutos
     * Camilo Niño: 2 Horas 20 Minutos
