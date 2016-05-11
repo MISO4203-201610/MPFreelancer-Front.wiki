@@ -4,6 +4,12 @@
 * [Dejar de hacer](#-dejar-de-hacer)
 * [Hacer menos de](#-hacer-menos-de)
 
+Antes de detallar todas las aristas del análisis de estrella de mar es importante analizar dos aspectos relevantes en el trabajo en equipo:
+
+* _**Continuar haciendo**_: Pedir ayuda a los miembros del equipo si por alguna coyuntura de tiempo o conocimiento de la tecnología no se pueden llevara a cabo las tareas asignadas.
+
+* _**Hecer menos de**_: Delegar por delegar sin conocer las fortalezas, debilidades y disponibilidad de tiempo de todos los miembros del equipo.
+
 
 ## ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Gnome-emblem-default.svg/25px-Gnome-emblem-default.svg.png) Empezar a hacer
 
