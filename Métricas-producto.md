@@ -75,8 +75,16 @@ Estos datos están soportados por la siguiente información tomada del Teamwork:
     * Fernanda Calderón:
     * Camilo Niño:
     * Nicolás Bonet:
-    * Alex Chacón:
+    * Alex Chacón: 9 Horas 20 Minutos
  
+Estos datos están soportados por la siguiente información tomada del Teamwork:
+
+
+   > Costos asociados a la revisión y al aseguramiento de la calidad 
 
 ![Test](img/repTest1.png)
+
+
+   > Costos asociados a la corrección de defectos 
+
 ![Test](img/repTest2.png)
