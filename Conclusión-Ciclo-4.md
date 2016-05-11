@@ -17,14 +17,14 @@ Pruebas | 1.308
 
 Requerimiento | Completado
 ------------ | -------------
-R6 | Sí
-R7 | Sí
-R8 | Sí
-R9 | No
-R10 | No
-R11 | Sí
+R6 | 100%
+R7 | 100%
+R8 | 100%
+R9 | 100%
+R10 | 100%
+R11 | 100%
 
-Porcentaje de requerimientos completados: 66%
+Porcentaje de requerimientos completados: **100%**
 
 #### Desarrollo y cubrimiento de pruebas
 
