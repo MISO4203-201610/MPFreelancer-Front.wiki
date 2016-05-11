@@ -39,4 +39,5 @@
 * [Entregable: Métricas producto](Métricas producto)
 * [Entregable: Métricas proceso](Métricas proceso)
 * [Entregable: Estrella de mar](Estrella de mar)
+* [Entregable: Lecciones aprendidas](Lecciones aprendidas)
 * [Entregable: Conclusión](Conclusión Ciclo 4)
