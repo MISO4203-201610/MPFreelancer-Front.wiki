@@ -4,27 +4,7 @@
 
 # Métricas del producto
 
-#### Totalizacion lineas del producto
-
-Capa | # de Lineas
------------- | -------------
-Front | 615
-Servicios | 325
-Back | 1.162
-Pruebas | 1.308
-
-#### Porcentaje requerimientos completados
-
-Requerimiento | Completado
------------- | -------------
-R6 | 100%
-R7 | 100%
-R8 | 100%
-R9 | 100%
-R10 | 100%
-R11 | 100%
-
-Porcentaje de requerimientos completados: **100%**
+* [Métricas producto ciclo 4](https://github.com/MISO4203-201610/MPFreelancer-Front/wiki/M%C3%A9tricas%20producto)
 
 #### Desarrollo y cubrimiento de pruebas
 
