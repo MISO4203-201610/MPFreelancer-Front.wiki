@@ -8,8 +8,17 @@
 ## Fernanda Calderón
 
 ![imagen](img/fer.png)
-* Análisis
+* _**Opinión general**_
 
+La opinión general en el ciclo No. 4 resalta su actitud positiva y disposición de colaboración. Estos aspectos son fundamentales para garantizar el éxito del proyecto.
+
+* _**Elementos por mejorar**_
+
+Se recomendó, como aspecto más relevante, adquirir más responsabilidades y actividades frente al equipo pero sin excederse en adquirir compromisos que, por las limitaciones de tiempo, no se van a poder finalizar con la calidad esperada por el equipo.
+
+* _**Aspectos específicos**_
+
+Como aspectos más relevantes cabe resaltar la calificación dada a la actitud positiva hacia el trabajo en equipo, el respeto y flexibilidad hacia las ideas de los demás y el cumplimiento de las tareas asignadas.
 
 ## Camilo Niño
 
@@ -21,21 +30,21 @@ La visión minimalista y práctica del desarrollo pudo haber ahorrado mucho tiem
 * _**Elementos por mejorar**_
 
 En particular se recomienda la organización del tiempo con el objetivo de avanzar tempranamente con los compromisos de trabajo. Esta conclusión se deduce a partir de los siguientes comentarios:
-
-* Ser totalmente cumplido con los compromisos. 
-* Mostrar avances más tempranamente. 
-* Socializar más frecuentemente con los compañeros.
+    
+    * Ser totalmente cumplido con los compromisos. 
+    * Mostrar avances más tempranamente. 
+    * Socializar más frecuentemente con los compañeros.
 
 * _**Aspectos específicos**_
 
 Es importante tener en cuenta la puntualidad en las entregas y la organización del tiempo entre los compromisos laborales, académicos y personales.Esta conclusión se deduce a partir de los siguientes comentarios:
 
-* Buena calidad en los entregables.
-* Anticipación en las entregas.
-* Hizo falta puntualidad en pocas reuniones.
-* Buenos aportes en reuniones grupales.
-* Ideas destacadas sobre el producto.
-* Mínima preparación en las entregas.
+    * Buena calidad en los entregables.
+    * Anticipación en las entregas.
+    * Hizo falta puntualidad en pocas reuniones.
+    * Buenos aportes en reuniones grupales.
+    * Ideas destacadas sobre el producto.
+    * Mínima preparación en las entregas.
 
 ## Nicolás Bonet
 
