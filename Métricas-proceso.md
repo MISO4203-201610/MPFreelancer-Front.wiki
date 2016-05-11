@@ -70,10 +70,10 @@ De esta manera, se podrá hacer el seguimiento diario de las tareas cumplidas me
 El resumen del seguimiento diario del porcentaje de tareas completadas durante un día se presenta en la siguiente tabla:
 
 
-| class="wikitable"
-! Due Date
-! VP
-! VG
+|Due Date
+| VP
+| VG
+|-|-|-|
 |-
 | 09/04/2016
 | 1,99%
