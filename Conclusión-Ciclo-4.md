@@ -48,7 +48,7 @@ Porcentaje de requerimientos completados: **100%**
 
 # Reflexión estrella de mar
 
-* [Estrella de mar ciclo 4](https://github.com/MISO4203-201610/MPFreelancer-Front/wiki/An%C3%A1lisis-estrella-de-mar)
+* [Estrella de mar ciclo 4](https://github.com/MISO4203-201610/MPFreelancer-Front/wiki/Estrella-de-mar)
 
 # Lecciones aprendidas y aspectos de mejora
 
