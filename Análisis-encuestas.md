@@ -7,14 +7,24 @@
 
 ## Fernanda Calderón
 
-id | Descripcion
------------- | -------------
-![imagen](img/fer.png) | * Análisis
-* Test
+![imagen](img/fer.png)
+* Análisis
 
 
 ## Camilo Niño
 
+![imagen](img/camilo.png)
+* Análisis
+
+
 ## Nicolás Bonet
 
+![imagen](img/nicolas.png)
+* Análisis
+
+
 ## Alex Chacón
+
+![imagen](img/alex.png)
+* Análisis
+
